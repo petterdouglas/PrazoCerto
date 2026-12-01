@@ -80,7 +80,7 @@ O MVP foi projetado sob o conceito *mobile-first* para validar se uma interface 
 ## 🌐 Links do Projeto
 
 - 🔗 **Repositório Oficial:** [https://github.com/petterdouglas/PrazoCerto](https://github.com/petterdouglas/PrazoCerto)
-- 🎥 **Vídeo Pitch e Demonstração do MVP (YouTube):** *[Inserir link do vídeo publicado no YouTube]*
+- 🎥 **Vídeo Pitch e Demonstração do MVP (YouTube):** https://www.youtube.com/watch?v=LEJQPZQevQ8
 - 🔗 **Deploy / Publicação do MVP:** Configurado via [`render.yaml`](./render.yaml) (ver instruções abaixo para execução local ou em nuvem).
 
 ### Publicação do MVP em Nuvem
