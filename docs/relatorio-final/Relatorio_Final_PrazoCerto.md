@@ -1,11 +1,5 @@
 # 📘 Relatório Final Consolidado — PrazoCerto
 
-> **Instruções para o Grupo:**  
-> Este é o **documento oficial unificado do Relatório Final** (Seção 19 do Edital `Tp_Empreendedorismo_2026_2.pdf`), estruturado **exatamente na ordem obrigatória dos 45 tópicos** exigidos pelo Prof. Johnatan Oliveira.  
-> * Os tópicos do **Petter Douglas** (**1 a 6, 13 a 18, 22, 30, 31, 32, 33 e 40**) **já estão 100% preenchidos e revisados** neste arquivo.  
-> * **Gabriel, Heitor e Lucas:** basta substituir os blocos marcados com `[PREENCHER — Responsável: ...]` pelos seus respectivos textos e, ao final, exportar este documento para PDF na pasta `docs/relatorio-final/`.
-
----
 
 ## 1. Capa
 
@@ -554,8 +548,9 @@ Por fim, os estudos técnico, tributário e societário identificam condições 
 
 ---
 
-## 45. Apêndices (Registro das Contribuições Individuais e Link do Vídeo Pitch)
+## 45. Apêndices (Registro das Contribuições Individuais, Link do Vídeo Pitch e Repositório no Github)
 > **[PREENCHER — Responsável: Heitor Vieira]**  
 > *O que inserir aqui:*  
-> 1. **Link do Vídeo da Apresentação Final / Pitch no YouTube:** `[INSERIR LINK DO YOUTUBE AQUI]`  
-> 2. **Tabela de Registro das Contribuições Individuais dos 4 Integrantes (Item 18.2.21 do Edital):** Detalhando as entregas, módulos de código, entrevistas/testes e seções do dossiê/relatório produzidos por **Gabriel Coelho Costa**, **Heitor Ramos Vieira Rocha**, **Lucas Reis Silvino** e **Petter Douglas Rodrigues Araújo**.
+> 1. **Link do Vídeo da Apresentação Final / Pitch no YouTube:** https://www.youtube.com/watch?v=LEJQPZQevQ8 
+> 2. **Link do repositório no Github:** https://github.com/petterdouglas/PrazoCerto
+> 3. **Tabela de Registro das Contribuições Individuais dos 4 Integrantes (Item 18.2.21 do Edital):** Detalhando as entregas, módulos de código, entrevistas/testes e seções do dossiê/relatório produzidos por **Gabriel Coelho Costa**, **Heitor Ramos Vieira Rocha**, **Lucas Reis Silvino** e **Petter Douglas Rodrigues Araújo**.

@@ -105,5 +105,71 @@ O servidor Express serve a interface e a API no mesmo domínio, portanto o front
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/petterdouglas/PrazoCerto.git](https://github.com/petterdouglas/PrazoCerto.git)
+   git clone https://github.com/petterdouglas/PrazoCerto.git
    cd PrazoCerto
+   ```
+
+2. **Acesse a pasta do código-fonte e instale as dependências:**
+   ```bash
+   cd src
+   npm install
+   ```
+
+3. **Configure as variáveis de ambiente:**
+   Crie um arquivo `.env` na pasta `src/` baseado no arquivo `.env.example`:
+   ```bash
+   cp .env.example .env
+   ```
+
+4. **Crie o banco e carregue os dados de demonstração:**
+   ```bash
+   npm run db:init
+   npm run seed
+   ```
+   A seed cria, caso ainda não exista, o estabelecimento `Mercado Boa Compra` e inclui
+   lotes realistas em diferentes situações de validade. A execução pode ser repetida sem
+   duplicar os lotes. Para acessar a conta criada: `demo@prazocerto.local` / `123456`.
+
+5. **Inicie a aplicação:**
+   ```bash
+   npm run dev
+   ```
+
+6. **Acesse no navegador:**
+   Abra `http://localhost:3000` (ou a porta indicada no terminal).
+
+---
+
+## 📂 Estrutura do Repositório
+
+O repositório segue a organização exigida pela disciplina para garantir rastreabilidade de todas as etapas:
+
+```text
+/
+|-- README.md
+|-- render.yaml
+|-- docs/
+|   |-- entrega-01/        # Descoberta do problema e oportunidade
+|   |-- entrega-02/        # Validação do problema, clientes e mercado
+|   |-- entrega-03/        # Proposta de valor, modelo de negócio e definição do MVP
+|   |-- entrega-04/        # Documentação do MVP funcional e validação da solução
+|   |-- entrega-05/        # Consolidação final e dossiê empresarial
+|   |-- relatorio-final/   # Relatório final completo em PDF
+|   |-- apresentacao/      # Slides e materiais do Pitch
+|-- src/                   # Código-fonte do MVP PrazoCerto (Front-end + Back-end)
+|-- evidencias/            # Comprovações de entrevistas e testes (anonimizadas)
+|-- testes/                # Coleção Postman e evidências de testes
+|-- LICENSE                # Licença do projeto
+```
+
+---
+
+## 📊 Situação Atual do Projeto
+
+| Marco | Entrega | Data Limite | Status |
+| :---: | :--- | :---: | :---: |
+| **1** | Descoberta do problema e oportunidade | 29/09/2026 | ✅ Concluído |
+| **2** | Validação do problema, clientes e mercado | 13/10/2026 | ✅ Concluído |
+| **3** | Proposta de valor, modelo de negócio e definição do MVP | 27/10/2026 | ✅ Concluído |
+| **4** | **MVP funcional e validação da solução** | **10/11/2026** | ✅ **Concluído** |
+| **5** | **Entrega final e Pitch** | **01/12/2026** | ✅ **Concluído** |
