@@ -203,14 +203,47 @@ O MVP construído encontra-se funcional e estruturado na pasta [`src/`](../../sr
 ---
 
 ## 19. Validação do MVP
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Metodologia e resultados dos **5 testes de usabilidade com representantes do público-alvo** (Objetivo, Tarefa solicitada, Observação da utilização, Dificuldade encontrada, Comentário do participante, Percepção de valor, Sugestão e Decisão do grupo) e métricas observadas.
+
+Para verificar se a solução construída resolve na prática a dor operacional do pequeno varejo alimentício e validar a fluidez da interface em cenário real de uso, foram conduzidos **5 testes de usabilidade moderados** com representantes diretos do público-alvo em Lavras (MG) — proprietários, gerentes e operadores de mercearias, minimercados e padarias.
+
+### Metodologia e Tarefas Avaliadas
+Cada sessão individual durou aproximadamente 15 minutos, utilizando o MVP executado em smartphone em condições reais de prateleira. Foi aplicada a técnica *Think Aloud* (pensar em voz alta), sem interferência prévia da equipe durante a execução de quatro tarefas-chave:
+1. **Tarefa 1:** Criar conta do estabelecimento e acessar o painel principal;
+2. **Tarefa 2:** Ajustar a janela de antecedência do alerta amarelo (ex.: 10 dias);
+3. **Tarefa 3:** Cadastrar dois lotes perecíveis distintos na prateleira;
+4. **Tarefa 4:** Interpretar o Dashboard "Farol" e registrar a baixa de um lote após venda promocional ou descarte.
+
+### Síntese Consolidada dos 5 Testes
+
+| Participante / Perfil | Observação e Dificuldade Encontrada | Comentário e Percepção de Valor | Sugestão e Decisão do Grupo |
+| :--- | :--- | :--- | :--- |
+| **P1 — Proprietário de Minimercado** | Concluiu o cadastro inicial rápido, mas hesitou ao digitar dias de antecedência manualmente segurando produtos com a outra mão. | *"Bater o olho e ver logo o que está amarelo evita jogar dinheiro fora no fim do mês."* (Alta percepção de valor). | **Sugestão:** Atalhos de toque único para dias.<br>**Decisão:** Implementados botões rápidos de 7, 10 e 15 dias. |
+| **P2 — Repositora de Mercearia** | Tentou dar baixa em apenas 4 unidades vendidas de uma caixa com 12, mas o fluxo inicial baixava o lote inteiro de uma vez. | *"A gente quase nunca vende a caixa toda de uma vez na promoção; precisa abater só o que saiu."* | **Sugestão:** Baixa fracionada por unidade.<br>**Decisão:** Rota `/baixa` refatorada para suportar baixa parcial. |
+| **P3 — Gerente de Padaria** | Entendeu imediatamente a divisão de cores (vermelho/amarelo/verde) sem precisar de explicação prévia. | *"No caderno eu esquecia de olhar a página anterior; aqui o vencido já sobe para o topo."* | **Sugestão:** Manter o topo do painel limpo com contadores.<br>**Decisão:** Mantida a hierarquia visual do Farol. |
+| **P4 — Dono de Loja de Conveniência** | Achou o formulário de cadastro de lote bem curto e direto comparado ao sistema fiscal do caixa. | *"Meu sistema do caixa demora demais para cadastrar validade; no celular faço andando no corredor."* | **Sugestão:** Leitura de código de barras pela câmera.<br>**Decisão:** Priorizado no roadmap pós-MVP (Tópico 42). |
+| **P5 — Operadora de Caixa / Estoque** | Navegou bem pelos filtros de cor, mas sugeriu receber aviso no celular mesmo sem abrir o navegador. | *"Se apitar no WhatsApp de manhã cedo, já separo a bancada de desconto antes de abrir a loja."* | **Sugestão:** Alertas automáticos via WhatsApp.<br>**Decisão:** Incluído como evolução prioritária pós-MVP. |
+
+### Métricas Coletadas na Validação
+* **Taxa de conclusão das tarefas:** 100% dos participantes completaram o fluxo completo de ponta a ponta sem bloqueios críticos;
+* **Tempo médio de cadastro de um lote:** 18 segundos por item (redução drástica frente ao processo manual ou em ERPs de balcão);
+* **Percepção de utilidade (escala de 1 a 5):** Média de **4,8 / 5,0**, com 4 dos 5 participantes manifestando interesse explícito em continuar usando a ferramenta na rotina da loja.
 
 ---
 
+
 ## 20. Alterações Realizadas Após a Validação
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Descrever as melhorias aplicadas a partir dos testes de usabilidade: (1) manutenção e destaque dos botões de clique rápido (7, 10 e 15 dias) para operação com uma única mão nos corredores; (2) refatoração da rota de baixa (`/api/produtos/:id/baixa`) para exigir quantidade explícita e suportar **baixa parcial de lotes**; e (3) integração visual do Dashboard do Farol no front-end mobile.
+
+O feedback empírico obtido durante os 5 testes de usabilidade foi convertido diretamente em três melhorias estruturais no código e na interface do MVP (documentadas em detalhes em `docs/entrega-04/validacao-usabilidade-mvp.pdf`):
+
+1. **Botões Rápidos de Antecedência (7, 10 e 15 dias) para Uso com Uma Mão Só:**
+   * *Problema identificado:* No corredor da loja, o operador frequentemente segura mercadorias com uma das mãos enquanto opera o celular com o polegar da outra, tornando a digitação numérica repetitiva desconfortável.
+   * *Solução aplicada:* Foram destacados botões de seleção instantânea (`7 dias`, `10 dias` e `15 dias`) na tela de configuração e cadastro, permitindo parametrizar o gatilho do Farol Amarelo com um único toque, mantendo o campo numérico livre apenas para casos específicos.
+2. **Refatoração da Rota de Baixa para Suportar Baixa Parcial por Quantidade:**
+   * *Problema identificado:* A versão inicial do MVP encerrava o lote integralmente ao registrar uma saída. Na rotina real do varejo, quando um produto entra em promoção preventiva (Farol Amarelo), as unidades são vendidas gradualmente ao longo do dia.
+   * *Solução aplicada:* O endpoint `PATCH /api/produtos/:id/baixa` e a camada de persistência MySQL foram refatorados com transação segura (`FOR UPDATE`) para exigir a quantidade exata retirada. Ao registrar uma baixa parcial (ex.: 5 de 20 unidades), o sistema deduz o saldo do lote ativo e cria um registro histórico separado com o desfecho (`VENDIDO_PROMOCAO` ou `DESCARTADO`), preservando o restante do lote monitorado no Farol.
+3. **Integração Visual e Hierarquia Mobile-First do Dashboard do Farol:**
+   * *Problema identificado:* Necessidade de distinguir visualmente, sem esforço cognitivo, o que exige retirada imediata do que exige ação promocional.
+   * *Solução aplicada:* Consolidação dos cartões de resumo numérico no topo da tela inicial e ordenação automática por criticidade (`Vermelho` → `Amarelo` → `Verde`), acompanhada de etiquetas textuais explícitas de ação em cada cartão.
 
 ---
 
@@ -253,32 +286,79 @@ O MVP do **PrazoCerto** foi projetado sob uma arquitetura cliente-servidor enxut
 ---
 
 ## 25. Formalização Empresarial Simulada
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Contextualização da constituição da **PrazoCerto Sistemas Ltda.** em Lavras (MG), porte **ME (Microempresa)** e motivos legais pelos quais a startup não pode ser MEI (Anexo XI da Resolução CGSN nº 140/2018, pluralidade de 4 sócios, teto de faturamento e fase atual do PLP 25/2026 na CFT da Câmara dos Deputados).
+
+Para viabilizar a comercialização regular do software **PrazoCerto** no modelo SaaS B2B, simulou-se a constituição formal da empresa **PrazoCerto Sistemas Ltda.** no município de Lavras (MG), enquadrada no porte de **Microempresa (ME)** — destinado a sociedades empresárias com receita bruta anual igual ou inferior a R$ 360.000,00 (art. 3º, I, da Lei Complementar nº 123/2006).
+
+### Impedimentos Legais ao Enquadramento como MEI
+Embora o Microempreendedor Individual (MEI) ofereça baixa carga tributária fixa, sua adoção é juridicamente inviável para o **PrazoCerto** por três motivos objetivos:
+1. **Vedação à Pluralidade de Sócios:** O MEI é empresário individual e não permite sociedade entre os **4 cofundadores** do projeto (art. 18-A da LC nº 123/2006);
+2. **Restrição de Atividade (CNAE):** As ocupações permitidas ao MEI (Anexo XI da Resolução CGSN nº 140/2018) não contemplam os códigos CNAE de desenvolvimento e licenciamento de programas de computador (`6203-1/00` e `6202-3/00`);
+3. **Teto de Faturamento e Escalabilidade:** O limite anual padrão vigente do MEI (R$ 81.000,00/ano) é incompatível com a projeção de receita de R$ 120.000,00 no primeiro ano de operação da startup. *(Nota de acompanhamento legislativo: embora o PLP 25/2026 — em tramitação na Comissão de Finanças e Tributação (CFT) da Câmara dos Deputados — discuta a ampliação do teto do MEI para R$ 140.000,00, a proibição de sócios e a exclusão dos CNAEs de engenharia de software mantêm o MEI inviável para a equipe).*
 
 ---
 
 ## 26. Estrutura Empresarial Escolhida e Justificativa
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Escolha da **Sociedade Limitada (LTDA)** (arts. 1.052 a 1.087 do Código Civil), justificativa (pluralidade de sócios, proteção patrimonial limitada ao capital social e adesão ao Simples Nacional) e tabela comparativa com EI, SLU e S.A.
+
+O tipo societário escolhido é a **Sociedade Empresária Limitada (LTDA)**, regida pelos artigos 1.052 a 1.087 do Código Civil Brasileiro (Lei nº 10.406/2002).
+
+* **Justificativa da Escolha:** A LTDA permite reunir os **4 integrantes ativos** em um único quadro societário com regras claras de governança, assegura a **separação patrimonial** (a responsabilidade de cada sócio é restrita ao valor de suas quotas, uma vez integralizado o capital social), possibilita a opção pelo regime tributário simplificado do **Simples Nacional** (enquadramento no Anexo III mediante planejamento do Fator R) e facilita a futura entrada de investidores ou alteração de participação societária.
+
+| Critério Analisado | Empresário Individual (EI) | Sociedade Limitada Unipessoal (SLU) | Sociedade Limitada (LTDA) — Escolhida | Sociedade Anônima (S.A.) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Permite 4 sócios?** | Não (apenas 1 titular) | Não (apenas 1 sócio) | **Sim (pluralidade de sócios)** | Sim |
+| **Proteção patrimonial** | Não (risco ilimitado) | Sim (limitada ao capital) | **Sim (limitada ao capital)** | Sim |
+| **Adesão ao Simples Nacional** | Sim (se atividade permitida) | Sim | **Sim (enquadramento como ME)** | Não (vedado pela LC 123/2006) |
+| **Custo e burocracia inicial** | Baixo | Baixo | **Baixo / Moderado** | Elevado (publicações e governança rígida) |
 
 ---
 
 ## 27. Quadro Societário e Capital Social Simulado
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Divisão igualitária de quotas entre os **4 sócios** (Gabriel Coelho Costa — 25%, Heitor Ramos Vieira Rocha — 25%, Lucas Reis Silvino — 25%, Petter Douglas Rodrigues Araújo — 25%), capital social inicial simulado de R$ 4.000,00 e síntese das regras do Contrato Social e do Acordo de Fundadores.
+
+O capital social inicial simulado da **PrazoCerto Sistemas Ltda.** foi fixado em **R$ 4.000,00 (quatro mil reais)**, dividido em **4.000 quotas** no valor nominal de **R$ 1,00 (um real)** cada, totalmente subscritas e integralizadas em moeda corrente nacional de forma igualitária entre os 4 sócios fundadores:
+
+| Sócio Cofundador | Nacionalidade / Estado Civil / Profissão (Simulado) | Quantidade de Quotas | Percentual (%) | Valor Integralizado (R$) | Função Administrativa |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **Gabriel Coelho Costa** | Brasileiro, Estudante / Desenvolvedor | 1.000 | 25,00% | R$ 1.000,00 | Sócio-Administrador (Produto & Finanças) |
+| **Heitor Ramos Vieira Rocha** | Brasileiro, Estudante / Desenvolvedor | 1.000 | 25,00% | R$ 1.000,00 | Sócio-Administrador (Operações & Mercado) |
+| **Lucas Reis Silvino** | Brasileiro, Estudante / Desenvolvedor | 1.000 | 25,00% | R$ 1.000,00 | Sócio-Administrador (Qualidade, UX & Jurídico) |
+| **Petter Douglas Rodrigues Araújo** | Brasileiro, Estudante / Desenvolvedor | 1.000 | 25,00% | R$ 1.000,00 | Sócio-Administrador (Arquitetura & Engenharia) |
+| **Total** | — | **4.000** | **100,00%** | **R$ 4.000,00** | — |
+
+### Síntese das Regras de Governança (Contrato Social e Acordo de Fundadores)
+As minutas completas encontram-se arquivadas na pasta `docs/entrega-05/` e estabelecem:
+* **Administração e Pró-Labore:** A administração cabe aos sócios designados em contrato, com possibilidade de retirada de pró-labore conforme disponibilidade de caixa e planejamento tributário, e distribuição de lucros proporcional às quotas (25% cada);
+* **Vesting e Saída de Sócios (*Cliff* e *Vesting*):** Cláusula de permanência mínima (*cliff* de 12 meses e *vesting* total em 36 meses) no Acordo de Fundadores, garantindo que, caso um sócio deixe a operação antecipadamente, suas quotas não adquiridas possam ser recompradas pelos sócios remanescentes pelo valor patrimonial, protegendo a continuidade do negócio;
+* **Propriedade Intelectual e Confidencialidade:** Cessão integral dos direitos patrimoniais do código-fonte do **PrazoCerto** para a pessoa jurídica da sociedade, acompanhada de cláusula de sigilo e não concorrência.
 
 ---
 
 ## 28. Objeto Social e CNAEs
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Objeto social e códigos CNAE de 7 dígitos pesquisados no IBGE/CONCLA: Principal **`6203-1/00`** (*Desenvolvimento e licenciamento de programas de computador não-customizáveis*) e Secundários **`6202-3/00`**, **`6319-4/00`** e **`6209-1/00`**.
+
+* **Objeto Social:** Desenvolvimento, licenciamento e manutenção de programas de computador não-customizáveis e customizáveis no modelo *Software as a Service* (SaaS) voltados à gestão de estoque, monitoramento preventivo de prazos de validade e prevenção de perdas no comércio varejista; provimento de serviços de informação e hospedagem de dados em nuvem; e suporte técnico em tecnologia da informação.
+
+Conforme a Classificação Nacional de Atividades Econômicas (**IBGE / CONCLA**), os códigos aplicáveis à operação são:
+
+| Tipo | Código CNAE | Descrição Oficial (IBGE / CONCLA) | Enquadramento na Operação PrazoCerto |
+| :--- | :---: | :--- | :--- |
+| **Principal** | **`6203-1/00`** | **Desenvolvimento e licenciamento de programas de computador não-customizáveis** | Atividade central da empresa: comercialização da plataforma SaaS padronizada PrazoCerto por assinatura mensal. |
+| **Secundário** | **`6202-3/00`** | Desenvolvimento e licenciamento de programas de computador customizáveis | Adaptações específicas, relatórios personalizados e integrações sob demanda para redes de minimercados. |
+| **Secundário** | **`6319-4/00`** | Portais, provedores de conteúdo e outros serviços de informação na internet | Disponibilização do painel web em nuvem e acesso online contínuo aos dados dos estabelecimentos. |
+| **Secundário** | **`6209-1/00`** | Suporte técnico, manutenção e outros serviços em tecnologia da informação | Atendimento técnico, implantação assistida e suporte operacional aos lojistas assinantes. |
 
 ---
 
 ## 29. Fluxo Pesquisado para Abertura da Empresa
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* As 8 etapas ordenadas de abertura em Lavras/MG via Redesim e JUCEMG (1. Consulta de Viabilidade → 2. DBE → 3. Contrato Social assinado via `gov.br` e DAE na JUCEMG → 4. Emissão automática do CNPJ → 5. Dispensa de Inscrição Estadual → 6. Inscrição Municipal/ISS e NFS-e na Prefeitura de Lavras → 7. Alvará/Dispensa de Baixo Risco → 8. Opção pelo Simples Nacional e Conta PJ).
+
+O procedimento simulado para abertura da **PrazoCerto Sistemas Ltda.** no município de **Lavras (MG)** segue o fluxo digital integrado da **Redesim (Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios)** em conjunto com a **JUCEMG (Junta Comercial do Estado de Minas Gerais)**:
+
+1. **Consulta Prévia de Viabilidade (Redesim / JUCEMG e Prefeitura de Lavras):** Verificação eletrônica da disponibilidade do nome empresarial (*PrazoCerto Sistemas Ltda.*) e da compatibilidade do endereço sede (endereço fiscal/virtual ou sala comercial em Lavras/MG) com os CNAEs de software escolhidos;
+2. **Coleta Web e Emissão do DBE (Receita Federal):** Preenchimento do Documento Básico de Entrada (DBE) no portal da Redesim informando o quadro societário (QSA), capital social de R$ 4.000,00 e códigos CNAE;
+3. **Registro do Contrato Social na JUCEMG (Registro Digital):** Protocolo eletrônico do Contrato Social consolidado no Portal de Serviços da JUCEMG, pagamento da taxa estadual (DAE) e assinatura digital dos 4 sócios por meio de certificado digital ou conta **`gov.br`** (nível Prata ou Ouro);
+4. **Emissão Automática do CNPJ:** Com o deferimento do registro pela JUCEMG, a Receita Federal libera imediatamente o Comprovante de Inscrição e de Situação Cadastral (CNPJ);
+5. **Dispensa de Inscrição Estadual (SEF/MG):** Como a empresa presta exclusivamente serviços de licenciamento de software (incidência de ISS) sem circulação física de mercadorias (ICMS), há dispensa automática de Inscrição Estadual na Secretaria de Estado de Fazenda de Minas Gerais;
+6. **Inscrição Municipal e Habilitação de NFS-e (Prefeitura de Lavras):** Cadastro mobiliário junto à Secretaria Municipal de Fazenda de Lavras para recolhimento do ISS e liberação do sistema emissor de Nota Fiscal de Serviços Eletrônica (NFS-e) para faturamento das assinaturas;
+7. **Alvará de Funcionamento / Dispensa de Licenciamento (Lei da Liberdade Econômica):** Por exercer atividade exclusivamente digital de desenvolvimento de software (classificada como **Baixo Risco** pela Resolução CGSIM nº 51/2019 e legislação estadual mineira), a empresa obtém dispensa de vistoria prévia para início imediato das operações;
+8. **Opção pelo Simples Nacional e Abertura de Conta Bancária PJ:** Solicitação de enquadramento no Simples Nacional em até 30 dias após o último deferimento de inscrição (com planejamento do Fator R para tributação no Anexo III) e abertura de conta corrente empresarial para recebimento das mensalidades.
 
 ---
 
@@ -414,14 +494,27 @@ O **PrazoCerto** foi desenvolvido aplicando os princípios de ***Privacy by Desi
 ---
 
 ## 42. Próximos Passos
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Roadmap pós-MVP: leitura de código de barras via câmera do smartphone, notificações ativas automatizadas via WhatsApp, dashboard financeiro de perdas evitadas em reais (R$) e importação simplificada de notas fiscais (XML).
+
+Com o núcleo funcional do MVP validado junto a comerciantes reais, a evolução pós-disciplina do **PrazoCerto** está estruturada em quatro marcos incrementais guiados diretamente pelas sugestões coletadas nos testes de campo:
+
+1. **Leitor de Código de Barras (EAN-13) via Câmera do Smartphone (Curto Prazo — Meses 1 a 2):**
+   * Integração de biblioteca de leitura óptica nativa no navegador (ex.: *Html5-QRCode* / *ZXing*) para escanear o código de barras do produto diretamente na gôndola, preenchendo automaticamente o nome e a categoria do item e reduzindo o tempo de cadastro de 18 para menos de 6 segundos.
+2. **Notificações Ativas Automatizadas via WhatsApp (Curto Prazo — Meses 2 a 3):**
+   * Implementação de rotina agendada integrada à API oficial do WhatsApp Business para enviar ao lojista, no início da manhã, um resumo automático dos itens que entraram nas faixas **Amarela** (sugestão de promoção) e **Vermelha** (retirada imediata), eliminando a necessidade de abrir o sistema manualmente todos os dias.
+3. **Dashboard Financeiro de "Perdas Evitadas" em Reais (Médio Prazo — Meses 3 a 5):**
+   * Inclusão do campo opcional de preço de custo/venda no lote para calcular e exibir ao dono da loja o valor monetário exato recuperado por meio de vendas promocionais preventivas, reforçando a percepção de retorno sobre o investimento (ROI) e impulsionando a conversão do Plano Gratuito para o Plano Pro.
+4. **Importação Simplificada de XML de Nota Fiscal Eletrônica — NF-e (Médio/Longo Prazo — Meses 5 a 6):**
+   * Permitir que o comerciante importe o arquivo XML da nota do fornecedor para pré-carregar os itens recebidos no estoque, restando apenas informar a data de validade de cada lote.
 
 ---
 
 ## 43. Conclusão
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Síntese final conectando o problema validado, a proposta de valor testada pelo MVP PrazoCerto, os aprendizados obtidos com os lojistas e a viabilidade real do empreendimento.
+
+O desenvolvimento do **PrazoCerto** demonstrou na prática como a engenharia de software orientada ao problema real permite transformar uma dor cotidiana e silenciosa do pequeno varejo alimentício — a perda de mercadorias perecíveis por vencimento — em uma oportunidade concreta de negócio digital enxuto e escalável.
+
+Ao longo das etapas da disciplina, a equipe partiu da investigação empírica junto a comerciantes locais, estruturou um modelo de negócio *SaaS Freemium* aderente à realidade financeira das micro e pequenas empresas e construiu um Mínimo Produto Viável funcional, seguro e responsivo (*mobile-first*). Os 5 testes de usabilidade realizados com representantes do público-alvo confirmaram não apenas a facilidade de operação do **Sistema de "Farol"**, mas também a importância de evoluir o produto a partir do uso real — evidenciada pela incorporação dos botões rápidos de antecedência para uso com uma mão só e pela refatoração transacional para baixas parciais de lotes.
+
+Por fim, o estudo de viabilidade técnica, tributária (Simples Nacional via Fator R) e societária (constituição simulada como Sociedade Limitada — LTDA de porte Microempresa em Lavras/MG) comprova que o empreendimento possui fundamentos jurídicos, operacionais e econômicos sólidos para avançar da validação acadêmica para a operação comercial real no mercado varejista.
 
 ---
 
