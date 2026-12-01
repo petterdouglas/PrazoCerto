@@ -39,8 +39,23 @@ O MVP do **PrazoCerto** foi projetado sob uma arquitetura cliente-servidor enxut
 ---
 
 ### 23. Viabilidade Operacional
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Explicar como a equipe de 4 sócios manterá a operação do SaaS no dia a dia (onboarding self-service simples, suporte enxuto via WhatsApp, monitoramento e evolução da plataforma).
+
+A operação diária do **PrazoCerto** foi estruturada para ser enxuta, padronizada e compatível com a dedicação inicial da equipe de **4 sócios cofundadores** (*PrazoCerto Sistemas Ltda.*), mantendo a estrutura de custos fixos prevista em **R$ 450,00/mês** (Seção 24) sem necessidade de contratação imediata de equipe de atendimento ou infraestrutura física.
+
+1. **Divisão Operacional entre os Sócios:**
+   Conforme definido no Acordo de Fundadores, cada sócio lidera uma frente operacional específica: **Heitor Ramos Vieira Rocha** (Operações, Mercado & Crescimento — aquisição de lojas, onboarding e suporte), **Gabriel Coelho Costa** (Produto & Finanças — precificação, faturamento e acompanhamento financeiro), **Lucas Reis Silvino** (Qualidade, UX & Conformidade Jurídica — testes com usuários e governança) e **Petter Douglas Rodrigues Araújo** (Arquitetura & Engenharia — infraestrutura em nuvem, banco de dados e evolução técnica).
+
+2. **Onboarding Rápido e *Self-Service* Assistido:**
+   Como a plataforma é uma aplicação web responsiva (*mobile-first*), o lojista não precisa instalar aplicativos nem configurar servidores locais. A ativação da conta leva menos de cinco minutos diretamente pelo navegador do celular: basta criar o estabelecimento, escolher a antecedência do alerta amarelo (atalhos de 7, 10 ou 15 dias) e registrar os primeiros lotes. Nos primeiros clientes em Lavras, esse processo será acompanhado presencialmente pela equipe comercial para garantir que o estoque crítico inicial já fique cadastrado.
+
+3. **Suporte Enxuto e Próximo via WhatsApp Business:**
+   O atendimento ao cliente será centralizado em um canal oficial de **WhatsApp Business** operado diretamente pelos fundadores em escala de revezamento em horário comercial. Esse formato elimina custos com ferramentas complexas de *help desk* na fase inicial, oferece resposta rápida em linguagem acessível ao pequeno varejista e funciona como canal contínuo de coleta de sugestões de melhoria.
+
+4. **Monitoramento Técnico e Evolução Contínua:**
+   Por adotar arquitetura SaaS centralizada (*multi-tenant* lógico isolado por `estabelecimento_id`), uma única implantação em nuvem atende simultaneamente todos os estabelecimentos assinantes. O monitoramento de disponibilidade da aplicação e do banco MySQL será realizado por meio dos logs do servidor e alertas automáticos da plataforma PaaS, enquanto correções e novas funcionalidades seguem fluxo incremental versionado no GitHub sem interromper a operação das lojas.
+
+5. **Capacidade de Escala:**
+   Com o fluxo padronizado de autoatendimento e suporte via WhatsApp, os 4 sócios conseguem operar confortavelmente uma base inicial de **10 a 50 estabelecimentos ativos** em regime *part-time*, atingindo com folga o ponto de equilíbrio operacional (12 assinaturas Pro) antes de demandar ampliação de equipe.
 
 ---
 
@@ -326,17 +341,48 @@ Para uma mensalidade de R$ 49,90, a operação prevê emissão de NFS-e pelo pre
 ---
 
 ### 37. Estratégia Inicial de Entrada no Mercado (Go-to-Market)
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Plano de aquisição dos primeiros 10 a 20 estabelecimentos em Lavras e região (visita presencial a mercearias e padarias de bairro com demonstração ao vivo no celular, onboarding no Plano Gratuito e parceria com associações comerciais locais).
+
+A estratégia de entrada no mercado (*Go-to-Market*) do **PrazoCerto** prioriza validação comercial rápida, baixo custo de aquisição e proximidade geográfica, com a meta de conquistar os **primeiros 10 a 20 estabelecimentos ativos em Lavras (MG) e região** nos primeiros meses de operação.
+
+1. **Perfil de Cliente Ideal (ICP Inicial):**
+   Mercearias de bairro, padarias, minimercados e lojas de conveniência independentes situados em Lavras (MG), com alta rotatividade de produtos perecíveis (laticínios, frios, panificação, bebidas e mercearia seca de giro curto) e que atualmente controlam validades de forma visual ou em anotações manuais.
+
+2. **Canais e Táticas de Aquisição:**
+   - **Prospecção Presencial Consultiva (Venda Direta Local):** Visitas presenciais aos estabelecimentos em horários de menor movimento no caixa (meio da manhã ou meio da tarde). Em uma abordagem objetiva de 5 a 10 minutos, o fundador demonstra o **Sistema de Farol** diretamente no smartphone do lojista e realiza o cadastro assistido de 5 a 10 lotes críticos da prateleira na hora, gerando percepção imediata de utilidade.
+   - **Adoção sem Fricção via Modelo *Freemium* (*Product-Led Growth*):** O **Plano Gratuito (até 50 lotes ativos)** elimina a barreira financeira inicial e dispensa cartão de crédito no cadastro. O lojista experimenta o sistema na rotina real e, ao comprovar a redução de perdas e ultrapassar o limite de 50 lotes ativos, migra naturalmente para o **Plano Pro (R$ 49,90/mês)**.
+   - **Parcerias Institucionais e Rede de Indicação:** Articulação com entidades locais — como a **Associação Comercial, Industrial e de Serviços de Lavras (ACIL)** e escritórios de contabilidade que atendem microempresas varejistas — para divulgação da solução entre associados, somada a um programa simples de indicação entre comerciantes (concessão de 1 mês gratuito no Plano Pro para cada loja indicada que ativar assinatura).
+
+3. **Funil Comercial Inicial:**
+   `Visita presencial / Indicação` $\rightarrow$ `Cadastro gratuito e ativação dos primeiros lotes` $\rightarrow$ `Uso semanal do Painel Farol e registro de baixas` $\rightarrow$ `Conversão para o Plano Pro ao atingir > 50 lotes ou demandar múltiplos usuários`.
 
 ---
 
 ### 38. Métricas do Negócio
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Indicadores acompanhados pela startup: CAC (Custo de Aquisição de Cliente), LTV (Lifetime Value), Churn Rate (Taxa de Cancelamento), Taxa de Conversão Gratuito $\rightarrow$ Pro e volume financeiro de perdas evitadas pelos lojistas.
+
+Para acompanhar a tração comercial, a retenção da base e a entrega real de valor ao lojista, a gestão do **PrazoCerto** monitorará seis indicadores-chave de desempenho (KPIs):
+
+| Indicador (KPI) | Fórmula / Definição Operacional | Meta Inicial / Referência | Frequência |
+| :--- | :--- | :--- | :---: |
+| **CAC (Custo de Aquisição de Cliente)** | $\frac{\text{Despesas comerciais e de divulgação}}{\text{Novos assinantes Pro no período}}$ | $\le \text{R\$ 80,00}$ por cliente (payback $\le 2$ meses) | Mensal |
+| **LTV (*Lifetime Value*)** | $\frac{\text{Ticket Médio (R\$ 49,90)}}{\text{Churn Rate Mensal}}$ | $\ge \text{R\$ 1.247,50}$ brutos ($\text{LTV/CAC} \ge 3\text{x}$) | Trimestral |
+| **Churn Rate (Cancelamento Mensal)** | $\frac{\text{Assinantes Pro cancelados no mês}}{\text{Total de assinantes Pro no início do mês}} \times 100$ | $< 4,0\%$ ao mês (retenção $\ge 25$ meses) | Mensal |
+| **Conversão Gratuito $\rightarrow$ Pro** | $\frac{\text{Lojas que migraram para o Plano Pro}}{\text{Total de lojas ativas no Plano Gratuito}} \times 100$ | $15\%$ a $25\%$ em até 60 dias de uso | Mensal |
+| **Ativação e Uso Semanal (WAU)** | Percentual de lojas cadastradas que registram ou dão baixa em $\ge 1$ lote por semana | $\ge 70\%$ da base ativa | Semanal |
+| **Perdas Evitadas no Estoque** | Quantidade e valor estimado dos lotes baixados como *"Vendido/Promoção"* antes do vencimento | Superar em $\ge 3\text{x}$ o valor da mensalidade (R$ 49,90) | Mensal |
+
+- **Coerência Econômica:** Considerando o ticket de **R$ 49,90/mês** e a margem de contribuição de **R$ 39,68** por assinatura no cenário-base (Anexo V, Seção 36), manter o CAC abaixo de R$ 80,00 garante recuperação do investimento comercial em aproximadamente dois meses e preserva uma relação **LTV/CAC superior a 3:1**, referência adotada para operações SaaS B2B saudáveis.
+- **Métrica-Estrela de Valor (*North Star Metric*):** O acompanhamento de **perdas evitadas** tangibiliza o retorno sobre o investimento (ROI) para o varejista: evitar o descarte de apenas 3 a 5 itens perecíveis por mês já cobre integralmente o custo da assinatura mensal.
 
 ---
 
 ### 39. Riscos e Limitações
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Matriz de riscos técnicos, operacionais e mercadológicos (ex.: resistência ou esquecimento do lojista em cadastrar novos lotes manualmente) e respectivas estratégias de mitigação.
+
+A matriz abaixo sintetiza os principais riscos operacionais, comerciais, técnicos e de escopo identificados para o empreendimento, acompanhados de suas respectivas medidas de mitigação:
+
+| Categoria | Risco / Limitação Identificada | Probabilidade | Impacto | Medida de Mitigação |
+| :--- | :--- | :---: | :---: | :--- |
+| **Operacional / Comportamental** | **Falta de disciplina do lojista no cadastro contínuo:** na correria diária da loja, o repositor pode esquecer de registrar novos lotes recebidos, deixando o painel desatualizado. | Alta | Alto | Interface *mobile-first* operável com uma mão, atalhos rápidos de antecedência (7/10/15 dias), onboarding assistido na implantação e inclusão futura de leitura de código de barras via câmera. |
+| **Comercial / Monetização** | **Permanência prolongada no Plano Gratuito:** estabelecimentos menores podem operar indefinidamente abaixo de 50 lotes sem converter para o Plano Pro. | Média | Alto | Calibragem do teto gratuito em 50 lotes ativos (gatilho natural para lojas com giro recorrente) e oferta de recursos exclusivos no Pro (múltiplos usuários, relatórios de perdas evitadas e alertas via WhatsApp). |
+| **Técnico / Infraestrutura** | **Oscilação de internet nos corredores e depósitos:** sinal instável de Wi-Fi ou rede móvel 4G dentro da loja pode dificultar consultas em tempo real. | Média | Médio | Front-end leve sem *bundles* pesados (baixo consumo de dados) e planejamento de cache local / fila de sincronização offline nas próximas versões pós-MVP. |
+| **Escopo do MVP** | **Ausência de integração nativa com PDV/ERP e NF-e:** no estágio atual, a entrada de lotes é manual e não importa XML de notas fiscais de compra. | Alta | Médio | Posicionar o PrazoCerto como ferramenta complementar de implantação imediata (sem depender de troca do sistema de caixa) e priorizar importação de XML no roadmap futuro. |
+| **Gestão / Equipe** | **Disponibilidade *part-time* dos sócios fundadores:** conciliação entre atividades acadêmicas e operação comercial na fase inicial. | Média | Médio | Divisão clara de responsabilidades formalizada no Acordo de Fundadores, arquitetura web única de baixa manutenção e reinvestimento das primeiras receitas recorrentes na operação. |
