@@ -51,38 +51,135 @@ O MVP do **PrazoCerto** foi projetado sob uma arquitetura cliente-servidor enxut
 ## Parte 2 — Formalização Empresarial Simulada e Documentos Societários (Itens 18.2.12 a 18.2.15)
 
 ### 25 e 26. Formalização Empresarial Simulada e Estrutura Escolhida
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Justificar a escolha pela **Sociedade Limitada (LTDA)** enquadrada no porte de **Microempresa (ME)** — comparando com EI, SLU e S.A., e explicando por que o MEI não permite sociedade entre 4 sócios nem contempla CNAEs de desenvolvimento/licenciamento de software (incluindo menção ao PLP 25/2026). *(Dica: consultar o arquivo `Plano_Formalizacao_PrazoCerto.pdf` já gerado nesta pasta).*
+
+Para viabilizar a comercialização regular da plataforma **PrazoCerto** no modelo *Software as a Service* (SaaS B2B), simulou-se a constituição formal da empresa **PrazoCerto Sistemas Ltda.** no município de **Lavras (MG)**, enquadrada no porte de **Microempresa (ME)** — regime destinado a sociedades empresárias com receita bruta anual igual ou inferior a R$ 360.000,00 (art. 3º, I, da Lei Complementar nº 123/2006).
+
+#### Impedimentos Legais ao Enquadramento como MEI
+Embora o Microempreendedor Individual (MEI) ofereça carga tributária reduzida e simplificação burocrática, sua adoção é juridicamente inviável para o **PrazoCerto** por três motivos objetivos:
+1. **Vedação à Pluralidade de Sócios:** O MEI é empresário individual e não permite sociedade entre os **4 cofundadores** do projeto (art. 18-A da LC nº 123/2006);
+2. **Restrição de Atividade (CNAE):** O rol de ocupações permitidas ao MEI (Anexo XI da Resolução CGSN nº 140/2018) não contempla os códigos CNAE de desenvolvimento e licenciamento de programas de computador (`6203-1/00` e `6202-3/00`);
+3. **Teto de Faturamento e Escalabilidade:** O limite anual padrão vigente do MEI (R$ 81.000,00/ano) é incompatível com a projeção de receita de R$ 120.000,00 no primeiro ano de operação da startup. *(Nota de acompanhamento legislativo: embora o PLP 25/2026 — em tramitação na Comissão de Finanças e Tributação (CFT) da Câmara dos Deputados — proponha a elevação do teto do MEI para R$ 140.000,00, a proibição de sócios e a exclusão das atividades de engenharia de software mantêm o MEI inviável para a equipe).*
+
+#### Justificativa da Sociedade Empresária Limitada (LTDA)
+O tipo societário escolhido é a **Sociedade Empresária Limitada (LTDA)**, regida pelos artigos 1.052 a 1.087 do Código Civil Brasileiro (Lei nº 10.406/2002), por reunir os seguintes atributos:
+* **Pluralidade de Sócios e Governança:** Permite formalizar os 4 integrantes ativos no quadro societário com divisão clara de quotas e regras internas de gestão;
+* **Proteção Patrimonial:** Separa o patrimônio pessoal dos sócios do patrimônio da empresa, limitando a responsabilidade de cada integrante ao valor de suas quotas após a integralização do capital social;
+* **Enquadramento Tributário Favorável:** Permite o enquadramento como Microempresa (ME) e a opção pelo **Simples Nacional** (tributação no Anexo III mediante planejamento do Fator R), reduzindo a carga tributária inicial;
+* **Escalabilidade Societária:** Facilita a futura entrada de investidores-anjo, aceleradoras ou novos sócios sem necessidade de transformação imediata do tipo jurídico.
+
+| Critério Analisado | Empresário Individual (EI) | Sociedade Limitada Unipessoal (SLU) | Sociedade Limitada (LTDA) — Escolhida | Sociedade Anônima (S.A.) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Permite 4 sócios?** | Não (apenas 1 titular) | Não (apenas 1 sócio) | **Sim (pluralidade de sócios)** | Sim |
+| **Proteção patrimonial** | Não (risco ilimitado) | Sim (limitada ao capital) | **Sim (limitada ao capital)** | Sim |
+| **Adesão ao Simples Nacional** | Sim (se atividade permitida) | Sim | **Sim (enquadramento como ME)** | Não (vedado pela LC 123/2006) |
+| **Custo e burocracia inicial** | Baixo | Baixo | **Baixo / Moderado** | Elevado (publicações e governança rígida) |
 
 ---
 
 ### 27. Quadro Societário e Capital Social Simulado
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Tabela com os **4 sócios** (Gabriel Coelho Costa, Heitor Ramos Vieira Rocha, Lucas Reis Silvino e Petter Douglas Rodrigues Araújo), participação igualitária de **25% das quotas sociais para cada um** e capital social inicial simulado (ex.: R$ 4.000,00 dividido em 4.000 quotas de R$ 1,00).
+
+O capital social inicial simulado da **PrazoCerto Sistemas Ltda.** foi definido em **R$ 4.000,00 (quatro mil reais)**, dividido em **4.000 (quatro mil) quotas** no valor nominal de **R$ 1,00 (um real)** cada, totalmente subscritas e integralizadas em moeda corrente nacional de forma igualitária entre os 4 sócios fundadores:
+
+| Sócio Cofundador | Qualificação Profissional (Simulada) | Quotas Subscritas | Participação (%) | Valor Integralizado (R$) | Liderança Executiva Inicial |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **Gabriel Coelho Costa** | Brasileiro, Estudante / Desenvolvedor | 1.000 | 25,00% | R$ 1.000,00 | Sócio-Administrador (Produto & Finanças) |
+| **Heitor Ramos Vieira Rocha** | Brasileiro, Estudante / Desenvolvedor | 1.000 | 25,00% | R$ 1.000,00 | Sócio-Administrador (Operações & Mercado) |
+| **Lucas Reis Silvino** | Brasileiro, Estudante / Desenvolvedor | 1.000 | 25,00% | R$ 1.000,00 | Sócio-Administrador (Qualidade, UX & Jurídico) |
+| **Petter Douglas Rodrigues Araújo** | Brasileiro, Estudante / Desenvolvedor | 1.000 | 25,00% | R$ 1.000,00 | Sócio-Administrador (Arquitetura & Engenharia) |
+| **Total** | — | **4.000** | **100,00%** | **R$ 4.000,00** | — |
 
 ---
 
 ### 28. Objeto Social e Pesquisa de CNAEs
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Redação do objeto social da *PrazoCerto Sistemas Ltda.* e detalhamento do **CNAE Principal `6203-1/00`** (*Desenvolvimento e licenciamento de programas de computador não-customizáveis*) e dos **CNAEs Secundários** (`6202-3/00`, `6319-4/00` e `6209-1/00`).
+
+* **Objeto Social:** Desenvolvimento, licenciamento e manutenção de programas de computador não-customizáveis e customizáveis no modelo *Software as a Service* (SaaS) voltados à gestão de estoque, monitoramento preventivo de prazos de validade e prevenção de perdas no comércio varejista; provimento de serviços de informação e hospedagem de dados em nuvem; e suporte técnico em tecnologia da informação.
+
+Conforme pesquisa oficial na Classificação Nacional de Atividades Econômicas (**IBGE / CONCLA**), os códigos de 7 dígitos aplicáveis ao empreendimento são:
+
+| Classificação | Código CNAE | Descrição Oficial (IBGE / CONCLA) | Aplicação na Operação PrazoCerto |
+| :--- | :---: | :--- | :--- |
+| **Principal** | **`6203-1/00`** | **Desenvolvimento e licenciamento de programas de computador não-customizáveis** | Atividade principal: comercialização da plataforma SaaS padronizada PrazoCerto por assinatura mensal recorrente. |
+| **Secundário** | **`6202-3/00`** | Desenvolvimento e licenciamento de programas de computador customizáveis | Adaptações específicas, relatórios personalizados e integrações sob demanda para redes de minimercados. |
+| **Secundário** | **`6319-4/00`** | Portais, provedores de conteúdo e outros serviços de informação na internet | Disponibilização do painel web em nuvem e acesso online contínuo aos dados dos estabelecimentos. |
+| **Secundário** | **`6209-1/00`** | Suporte técnico, manutenção e outros serviços em tecnologia da informação | Atendimento técnico, implantação assistida e suporte operacional aos lojistas assinantes. |
 
 ---
 
 ### 29. Fluxo Pesquisado para Abertura da Empresa em Lavras (MG)
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Passo a passo ordenado das 8 etapas de abertura via Redesim, JUCEMG, Receita Federal (CNPJ) e Prefeitura Municipal de Lavras (Inscrição Municipal/ISS, NFS-e e Alvará/Dispensa de Baixo Risco).
+
+O processo simulado de abertura e legalização da **PrazoCerto Sistemas Ltda.** em **Lavras (MG)** segue o fluxo digital integrado da **Redesim (Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios)** e da **JUCEMG (Junta Comercial do Estado de Minas Gerais)**, estruturado em 8 etapas ordenadas:
+
+1. **Consulta Prévia de Viabilidade (Redesim / JUCEMG e Prefeitura de Lavras):** Verificação eletrônica da disponibilidade do nome empresarial (*PrazoCerto Sistemas Ltda.*) e da compatibilidade do endereço sede (escritório/endereço fiscal em Lavras/MG) com o zoneamento municipal e os CNAEs de software escolhidos;
+2. **Coleta Web e Emissão do DBE (Receita Federal):** Preenchimento do Documento Básico de Entrada (DBE) no portal da Redesim informando o Quadro de Sócios e Administradores (QSA), capital social de R$ 4.000,00 e códigos CNAE;
+3. **Registro Digital do Contrato Social na JUCEMG:** Protocolo eletrônico do Contrato Social no Portal de Serviços da JUCEMG, recolhimento da taxa estadual (DAE) e assinatura digital dos 4 sócios mediante certificado digital ou conta **`gov.br`** (nível Prata ou Ouro);
+4. **Emissão Automática do CNPJ:** Com o deferimento do arquivamento pela JUCEMG, a Receita Federal libera imediatamente o Comprovante de Inscrição e de Situação Cadastral (CNPJ);
+5. **Dispensa de Inscrição Estadual (SEF/MG):** Por exercer exclusivamente prestação de serviços de licenciamento de software (incidência de ISS) sem circulação física de mercadorias (ICMS), há dispensa automática de Inscrição Estadual na Secretaria de Estado de Fazenda de Minas Gerais;
+6. **Inscrição Municipal e Liberação de NFS-e (Prefeitura de Lavras):** Cadastro mobiliário junto à Secretaria Municipal de Fazenda de Lavras para recolhimento do ISS e habilitação no sistema emissor de Nota Fiscal de Serviços Eletrônica (NFS-e) para faturamento das assinaturas;
+7. **Alvará de Funcionamento / Dispensa de Licenciamento (Lei da Liberdade Econômica):** Por atuar exclusivamente com desenvolvimento de software (atividade classificada como **Baixo Risco** pela Resolução CGSIM nº 51/2019 e legislação estadual mineira), a empresa obtém dispensa de vistoria prévia para início imediato das operações;
+8. **Opção pelo Simples Nacional e Abertura de Conta Bancária PJ:** Solicitação de enquadramento no Simples Nacional no Portal do Simples (em até 30 dias após o último deferimento de inscrição, com planejamento do Fator R para tributação no Anexo III) e abertura de conta corrente empresarial para recebimento das mensalidades.
 
 ---
 
 ### Anexo Societário A — Contrato Social Acadêmico Simulado (Item 18.2.13)
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Minuta do Contrato Social da **PrazoCerto Sistemas Ltda.** contendo qualificação dos 4 sócios, sede em Lavras/MG, objeto social (CNAEs), capital social (R$ 4.000,00 — 25% cada), cláusula de administração, distribuição de lucros e cláusula de sucessão/continuidade (art. 1.028 do Código Civil).
+
+> **CONTRATO SOCIAL DE CONSTITUIÇÃO DE SOCIEDADE EMPRESÁRIA LIMITADA**  
+> **PRAZOCERTO SISTEMAS LTDA.**  
+> *(Minuta elaborada exclusivamente para fins acadêmicos — Disciplina GCC137/UFLA — 2026/2)*
+>
+> **QUALIFICAÇÃO DOS SÓCIOS:**  
+> 1. **GABRIEL COELHO COSTA**, brasileiro, solteiro, estudante universitário e desenvolvedor de sistemas, portador do RG nº [00.000.000-0 SSP/MG] e CPF nº [000.000.000-00], residente e domiciliado em Lavras — MG;  
+> 2. **HEITOR RAMOS VIEIRA ROCHA**, brasileiro, solteiro, estudante universitário e desenvolvedor de sistemas, portador do RG nº [00.000.000-0 SSP/MG] e CPF nº [000.000.000-00], residente e domiciliado em Lavras — MG;  
+> 3. **LUCAS REIS SILVINO**, brasileiro, solteiro, estudante universitário e desenvolvedor de sistemas, portador do RG nº [00.000.000-0 SSP/MG] e CPF nº [000.000.000-00], residente e domiciliado em Lavras — MG;  
+> 4. **PETTER DOUGLAS RODRIGUES ARAÚJO**, brasileiro, solteiro, estudante universitário e desenvolvedor de sistemas, portador do RG nº [00.000.000-0 SSP/MG] e CPF nº [000.000.000-00], residente e domiciliado em Lavras — MG.
+>
+> **CLÁUSULA 1ª — Denominação, Porte e Sede:** A sociedade gira sob o nome empresarial **PRAZOCERTO SISTEMAS LTDA.**, nome fantasia **PrazoCerto**, enquadrada como **Microempresa (ME)**, com sede e foro na cidade de **Lavras, Estado de Minas Gerais**, com prazo de duração indeterminado.
+>
+> **CLÁUSULA 2ª — Objeto Social:** O objeto social consiste no desenvolvimento e licenciamento de programas de computador não-customizáveis (CNAE `6203-1/00`) e customizáveis (CNAE `6202-3/00`), portais, provedores de conteúdo e serviços de informação na internet (CNAE `6319-4/00`) e suporte técnico e manutenção em tecnologia da informação (CNAE `6209-1/00`).
+>
+> **CLÁUSULA 3ª — Capital Social e Responsabilidade:** O capital social é de **R$ 4.000,00 (quatro mil reais)**, dividido em **4.000 quotas** de **R$ 1,00** cada, totalmente integralizado em moeda corrente e distribuído igualmente à razão de **1.000 quotas (25% / R$ 1.000,00)** para cada um dos 4 sócios. A responsabilidade de cada sócio é restrita ao valor de suas quotas, respondendo todos solidariamente pela integralização do capital (art. 1.052 do Código Civil).
+>
+> **CLÁUSULA 4ª — Administração e Representação:** A administração da sociedade cabe aos sócios administradores designados, que a representarão ativa e passivamente, judicial e extrajudicialmente, isoladamente para atos de gestão ordinária e em conjunto de, no mínimo, 2 (dois) administradores para movimentação financeira relevante e contratação de obrigações superiores a R$ 2.000,00, sendo vedado o uso da denominação social em negócios estranhos ao objeto social.
+>
+> **CLÁUSULA 5ª — Pró-Labore e Distribuição de Lucros:** Os sócios administradores poderão retirar pró-labore mensal fixado de comum acordo. Ao final de cada exercício social (31 de dezembro), será levantado o balanço patrimonial e os lucros líquidos apurados serão distribuídos proporcionalmente às quotas (**25% cada**) ou destinados a reserva de reinvestimento por deliberação majoritária.
+>
+> **CLÁUSULA 6ª — Sucessão e Continuidade da Sociedade (Art. 1.028 do Código Civil):** Em caso de falecimento, incapacidade superveniente ou retirada de qualquer sócio, **a sociedade não será dissolvida**, continuando suas atividades com os sócios remanescentes. As quotas do sócio falecido ou retirante serão liquidadas com base em balanço patrimonial especial levantado na data do evento e pagas aos herdeiros ou ao retirante em até 12 (doze) parcelas mensais, salvo se os sócios remanescentes optarem por adquirir as quotas ou admitir os sucessores mediante acordo expresso.
+>
+> **CLÁUSULA 7ª — Propriedade Intelectual e Foro:** Todos os softwares, códigos-fonte, marcas e ativos digitais desenvolvidos para o *PrazoCerto* pertencem exclusivamente à pessoa jurídica da sociedade. Fica eleito o foro da Comarca de Lavras — MG para dirimir quaisquer questões oriundas deste contrato.
+>
+> *Lavras — MG, Dezembro de 2026. Assinado digitalmente via gov.br pelos 4 sócios fundadores.*
 
 ---
 
 ### Anexo Societário B — Acordo de Fundadores Simulado (Item 18.2.14)
-> **[PREENCHER — Responsável: Lucas Reis]**  
-> *O que inserir aqui:* Regras internas entre os 4 cofundadores: papéis e responsabilidades de cada sócio, cláusula de *vesting* / permanência mínima, direito de preferência na venda de quotas, critério de avaliação (*valuation*), não-concorrência e resolução de impasses.
+
+> **ACORDO DE FUNDADORES (MEMORANDO DE ENTENDIMENTOS SOCIETÁRIOS)**  
+> **PRAZOCERTO SISTEMAS LTDA.**  
+> *(Instrumento complementar ao Contrato Social — Disciplina GCC137/UFLA — 2026/2)*
+>
+> **1. Papéis e Responsabilidades Executivas:**  
+> Para assegurar eficiência operacional, cada sócio lidera uma frente específica sem prejuízo da igualdade societária (25% cada):
+> * **Gabriel Coelho Costa (Produto & Finanças):** Planejamento financeiro, gestão tributária, precificação e roadmap funcional;
+> * **Heitor Ramos Vieira Rocha (Operações, Mercado & Crescimento):** Aquisição de clientes (*Go-to-Market*), relacionamento comercial, suporte e métricas de retenção;
+> * **Lucas Reis Silvino (Qualidade, UX & Conformidade Jurídica):** Pesquisa e testes de usabilidade com usuários, interface mobile, governança societária e adequação à LGPD;
+> * **Petter Douglas Rodrigues Araújo (Arquitetura & Engenharia):** Infraestrutura cloud, segurança da informação, desenvolvimento back-end/API e banco de dados.
+>
+> **2. Cláusula de *Cliff* e *Vesting* (Permanência Mínima):**  
+> As 1.000 quotas de cada fundador sujeitam-se a um cronograma de aquisição progressiva (*vesting*) de **36 (trinta e seis) meses**, com período de carência (*cliff*) de **12 (doze) meses**:
+> * Caso um sócio se desligue voluntariamente ou seja excluído por abandono injustificado antes de completar 12 meses (*cliff*), suas quotas serão transferidas aos sócios remanescentes pelo valor nominal integralizado (R$ 1,00/quota);
+> * Após o 12º mês, o fundador consolida **33,33%** de suas quotas, adquirindo os **66,67%** restantes à razão mensal de **1/24 avos** até o 36º mês. Em caso de saída entre o 12º e o 36º mês, mantém as quotas já consolidadas (*vested*) e revende as não consolidadas (*unvested*) aos remanescentes pelo valor nominal.
+>
+> **3. Direito de Preferência e Critério de Avaliação (*Valuation*):**  
+> * **Direito de Preferência:** Qualquer intenção de alienação de quotas consolidadas deverá ser notificada por escrito aos demais sócios, que terão **30 (trinta) dias** de preferência para aquisição proporcional;
+> * **Critério de *Valuation*:** Na hipótese de saída amigável após o período de *vesting* ou exercício de compra entre sócios, o valor das quotas será apurado pelo maior critério entre: (i) o **Patrimônio Líquido Contábil** apurado em balanço especial na data do evento; ou (ii) o múltiplo de **2,5x a Receita Recorrente Anual (ARR)** verificada nos últimos 12 meses, descontadas as dívidas líquidas da sociedade.
+>
+> **4. Não Concorrência e Confidencialidade:**  
+> Durante a vigência da sociedade e pelo prazo de **12 (doze) meses** após seu desligamento, nenhum fundador poderá desenvolver, gerir ou prestar consultoria para produto concorrente direto no nicho de gestão de validade para o varejo alimentício, obrigando-se ainda ao sigilo permanente sobre código-fonte, métricas e base de clientes.
+>
+> **5. Resolução de Impasses (*Deadlock*) e Quóruns:**  
+> * Decisões estratégicas exigem aprovação de **maioria simples (3 de 4 sócios)**; decisões estruturais (alteração contratual, venda da empresa ou entrada de investidor) exigem **unanimidade (4 de 4 sócios)**;
+> * Em caso de empate persistente (2 a 2) em deliberação estratégica que paralise a operação por mais de 15 dias, os sócios submeterão a questão a um **mediador técnico/empresarial externo** (ex.: mentor de incubadora/Sebrae em Lavras) antes de qualquer medida judicial, ficando eleito o foro da Comarca de Lavras — MG.
+>
+> *Lavras — MG, Dezembro de 2026. Assinado digitalmente pelos 4 cofundadores.*
 
 ---
 
