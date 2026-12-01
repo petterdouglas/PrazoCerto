@@ -11,8 +11,10 @@
 ## Parte 1 — Análise de Viabilidade do Empreendimento (Item 18.2.11)
 
 ### 21. Viabilidade Mercadológica
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Demonstrar que existe demanda real e recorrente no pequeno varejo alimentício com base nos dados coletados nas entrevistas semiestruturadas e questionários da Entrega 2, além do espaço de mercado deixado pelos ERPs tradicionais.
+
+O público prioritário são mercearias, padarias e mercados com perecíveis e reposição frequente. As três entrevistas documentadas relatam controle manual, inclusive junto a sistemas de estoque, e apontam intensidade menor em uma conveniência com poucos perecíveis. Das quatro respostas ao formulário, três indicam promoções ou descontos para produtos próximos do vencimento. Os sete registros verificáveis não permitem generalizar a demanda regional ou estimar disposição a pagar; resta documentar ao menos mais uma interação válida para atingir o mínimo de oito do edital.
+
+A [ABRAS](https://static.abras.com.br/pdf/perdas2021.pdf) estimou perdas gerais de 1,79% do faturamento bruto dos supermercados em 2020, índice que inclui causas além do vencimento. Pesquisa do [Sebrae](https://bibliotecas.sebrae.com.br/chronus/ARQUIVOS_CHRONUS/bds/bds.nsf/ab9bb501c8904a780096e107a93aeace/%24File/19680.pdf) encontrou uso de software ou aplicativos de gestão em 44% dos pequenos negócios pesquisados em 2020. São indicadores de contexto, não resultados do PrazoCerto. Alertas também existem em concorrentes; a oportunidade proposta é uma rotina simples e centrada na validade. Medir uso semanal, conversão, cancelamentos e perdas em períodos comparáveis antes de atribuir redução ao produto.
 
 ---
 
@@ -43,8 +45,18 @@ O MVP do **PrazoCerto** foi projetado sob uma arquitetura cliente-servidor enxut
 ---
 
 ### 24. Viabilidade Financeira Inicial
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Apresentar estimativa de custos fixos mensais (hospedagem cloud, banco de dados MySQL, domínio, contador), projeção de receitas e cálculo do Ponto de Equilíbrio (*Break-even* — quantos assinantes do Plano Pro cobrem o custo mensal da operação).
+
+O orçamento mensal prevê hospedagem R$ 40, MySQL R$ 80, domínio R$ 4, contabilidade R$ 250 e reserva R$ 76: **R$ 450/mês**. São estimativas sem pró-labore, encargos de pessoal, aquisição de clientes ou investimento inicial; esses custos aumentam o equilíbrio. Os preços efetivos de infraestrutura devem ser cotados.
+
+Sem folha elegível, o cenário-base usa o Anexo V: com mensalidade de R$ 49,90, DAS de 15,5% e cartão de 4,98%, a contribuição é R$ 39,68 por assinatura e o equilíbrio é **12 assinaturas/mês**. No Anexo III, condicionado ao Fator R, o DAS de 6% gera contribuição de R$ 44,42 e equilíbrio operacional parcial de 11 assinaturas; a folha e os encargos necessários devem ser somados aos custos antes do cálculo completo.
+
+| Assinaturas/mês | Receita bruta | Contribuição após DAS e cartão | Resultado após fixos |
+| ---: | ---: | ---: | ---: |
+| 10 | R$ 499,00 | R$ 396,80 | -R$ 53,20 |
+| 30 | R$ 1.497,00 | R$ 1.190,40 | R$ 740,40 |
+| 60 | R$ 2.994,00 | R$ 2.380,80 | R$ 1.930,80 |
+
+Uma carteira de 10 assinaturas no primeiro mês, crescendo duas por mês até 32, soma 252 mensalidades no ano, receita bruta de R$ 12.574,80 e resultado operacional estimado de R$ 4.599,36, antes dos custos omitidos. A meta de R$ 120.000 exigiria cerca de 2.405 mensalidades no ano e não é a projeção-base.
 
 ---
 
@@ -58,7 +70,7 @@ Para viabilizar a comercialização regular da plataforma **PrazoCerto** no mode
 Embora o Microempreendedor Individual (MEI) ofereça carga tributária reduzida e simplificação burocrática, sua adoção é juridicamente inviável para o **PrazoCerto** por três motivos objetivos:
 1. **Vedação à Pluralidade de Sócios:** O MEI é empresário individual e não permite sociedade entre os **4 cofundadores** do projeto (art. 18-A da LC nº 123/2006);
 2. **Restrição de Atividade (CNAE):** O rol de ocupações permitidas ao MEI (Anexo XI da Resolução CGSN nº 140/2018) não contempla os códigos CNAE de desenvolvimento e licenciamento de programas de computador (`6203-1/00` e `6202-3/00`);
-3. **Teto de Faturamento e Escalabilidade:** O limite anual padrão vigente do MEI (R$ 81.000,00/ano) é incompatível com a projeção de receita de R$ 120.000,00 no primeiro ano de operação da startup. *(Nota de acompanhamento legislativo: embora o PLP 25/2026 — em tramitação na Comissão de Finanças e Tributação (CFT) da Câmara dos Deputados — proponha a elevação do teto do MEI para R$ 140.000,00, a proibição de sócios e a exclusão das atividades de engenharia de software mantêm o MEI inviável para a equipe).*
+3. **Teto de Faturamento e Escalabilidade:** O limite anual depende do ano e das regras de início de atividade. O [PLP 25/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602924) trata de programação e desenvolvimento de software no MEI, não do aumento do teto. A [LC 238/2026](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-238-21-outubro-2026-800071-publicacaooriginal-181678-pl.html) prevê R$ 110.000 em 2027 e R$ 140.000 a partir de 2028, observadas as condições legais. A pluralidade de sócios permanece incompatível com o MEI.
 
 #### Justificativa da Sociedade Empresária Limitada (LTDA)
 O tipo societário escolhido é a **Sociedade Empresária Limitada (LTDA)**, regida pelos artigos 1.052 a 1.087 do Código Civil Brasileiro (Lei nº 10.406/2002), por reunir os seguintes atributos:
@@ -116,7 +128,7 @@ O processo simulado de abertura e legalização da **PrazoCerto Sistemas Ltda.**
 5. **Dispensa de Inscrição Estadual (SEF/MG):** Por exercer exclusivamente prestação de serviços de licenciamento de software (incidência de ISS) sem circulação física de mercadorias (ICMS), há dispensa automática de Inscrição Estadual na Secretaria de Estado de Fazenda de Minas Gerais;
 6. **Inscrição Municipal e Liberação de NFS-e (Prefeitura de Lavras):** Cadastro mobiliário junto à Secretaria Municipal de Fazenda de Lavras para recolhimento do ISS e habilitação no sistema emissor de Nota Fiscal de Serviços Eletrônica (NFS-e) para faturamento das assinaturas;
 7. **Alvará de Funcionamento / Dispensa de Licenciamento (Lei da Liberdade Econômica):** Por atuar exclusivamente com desenvolvimento de software (atividade classificada como **Baixo Risco** pela Resolução CGSIM nº 51/2019 e legislação estadual mineira), a empresa obtém dispensa de vistoria prévia para início imediato das operações;
-8. **Opção pelo Simples Nacional e Abertura de Conta Bancária PJ:** Solicitação de enquadramento no Simples Nacional no Portal do Simples (em até 30 dias após o último deferimento de inscrição, com planejamento do Fator R para tributação no Anexo III) e abertura de conta corrente empresarial para recebimento das mensalidades.
+8. **Opção pelo Simples Nacional e Abertura de Conta Bancária PJ:** Para empresa em início de atividade, manifestar a opção pelo Simples no MAT/Redesim simultaneamente à inscrição no CNPJ, sujeito aos requisitos e deferimento; abrir conta PJ para recebimentos. [Receita Federal](https://www8.receita.fazenda.gov.br/SIMPLESNACIONAL/noticias/NoticiaCompleta.aspx?id=b6a7c2ab-c423-43a3-8253-c498bb49983a)
 
 ---
 
@@ -146,7 +158,7 @@ O processo simulado de abertura e legalização da **PrazoCerto Sistemas Ltda.**
 >
 > **CLÁUSULA 7ª — Propriedade Intelectual e Foro:** Todos os softwares, códigos-fonte, marcas e ativos digitais desenvolvidos para o *PrazoCerto* pertencem exclusivamente à pessoa jurídica da sociedade. Fica eleito o foro da Comarca de Lavras — MG para dirimir quaisquer questões oriundas deste contrato.
 >
-> *Lavras — MG, Dezembro de 2026. Assinado digitalmente via gov.br pelos 4 sócios fundadores.*
+> *Lavras — MG, Dezembro de 2026. Espaço destinado às assinaturas dos quatro sócios fundadores.*
 
 ---
 
@@ -179,7 +191,7 @@ O processo simulado de abertura e legalização da **PrazoCerto Sistemas Ltda.**
 > * Decisões estratégicas exigem aprovação de **maioria simples (3 de 4 sócios)**; decisões estruturais (alteração contratual, venda da empresa ou entrada de investidor) exigem **unanimidade (4 de 4 sócios)**;
 > * Em caso de empate persistente (2 a 2) em deliberação estratégica que paralise a operação por mais de 15 dias, os sócios submeterão a questão a um **mediador técnico/empresarial externo** (ex.: mentor de incubadora/Sebrae em Lavras) antes de qualquer medida judicial, ficando eleito o foro da Comarca de Lavras — MG.
 >
-> *Lavras — MG, Dezembro de 2026. Assinado digitalmente pelos 4 cofundadores.*
+> *Lavras — MG, Dezembro de 2026. Espaço destinado às assinaturas dos quatro cofundadores.*
 
 ---
 
@@ -197,7 +209,7 @@ Para proteger a identidade comercial do empreendimento em território nacional, 
    * **Classe NCL 09 (Secundária — Aplicativos):** *Programas de computador e aplicativos móveis baixáveis para controle de validade de mercadorias, leitura de lotes e alertas de vencimento.*
    * **Classe NCL 35 (Complementar — Gestão Comercial):** *Serviços de assessoria e informações computadorizadas para gestão comercial de estoques e controle de perdas no comércio varejista.*
 3. **Diagnóstico da Pesquisa de Anterioridade e Estratégia de Registro:**
-   * Termos isolados como *"Prazo"* ou *"Certo"* são de uso comum, mas a expressão composta **"PrazoCerto"** aplicada especificamente a software de monitoramento preventivo de validade no pequeno varejo alimentício apresenta **distintividade suficiente** nas Classes 09 e 42 (não se confundindo com marcas de serviços financeiros ou jurídicos em outras classes, pelo **Princípio da Especialidade**).
+   * A disponibilidade e a distintividade da expressão **"PrazoCerto"** nas classes pretendidas dependem de busca documentada e exame do INPI; a proteção não está assegurada. [INPI](https://www.gov.br/inpi/pt-br/servicos/marcas/guia-basico/guia-basico)
    * **Estratégia preventiva:** Protocolar o pedido no sistema **e-Marcas do INPI** como **"PrazoCerto Gestão de Validade"** (marca mista) titularizada pela pessoa jurídica **PrazoCerto Sistemas Ltda.**, usufruindo do **desconto de 60% nas taxas federais (GRU) concedido pelo INPI às Microempresas (ME)**.
 
 ---
@@ -276,7 +288,7 @@ O **PrazoCerto** foi desenvolvido aplicando os princípios de ***Privacy by Desi
 
 1. **Segurança da Informação Aplicada ao Código:**
    * **Criptografia de Senhas:** Utilização do algoritmo `bcryptjs` com geração de *salt* aleatório de 10 rodadas no momento do registro (`authController.js`), tornando inviável a recuperação da senha original mesmo em caso de vazamento do banco.
-   * **Autenticação *Stateless* com JWT:** Sessões autenticadas por tokens JSON Web Token assinados com chave secreta de ambiente (`process.env.JWT_SECRET`) e tempo de expiração definido (`expiresIn: '8h'`), compatível com a jornada de um turno de trabalho no varejo.
+   * **Autenticação *Stateless* com JWT:** Tokens têm expiração de sete dias. O código utiliza `JWT_SECRET` e possui uma chave padrão de desenvolvimento quando a variável não está definida; para implantação, é necessário configurar segredo próprio.
    * **Prevenção contra *SQL Injection*:** 100% das consultas SQL utilizam *Prepared Statements* / consultas parametrizadas (`pool.query('SELECT ... WHERE id = ?', [id])`), neutralizando ataques de injeção de SQL.
    * **Segregação de Segredos:** Credenciais de banco de dados e chaves JWT são mantidas exclusivamente no arquivo `.env` (ignorado pelo controle de versão via `.gitignore`), disponibilizando-se apenas o modelo `.env.example`.
 2. **Acessibilidade Visual e Ergonomia Mobile (*Design Inclusivo*):**
@@ -294,20 +306,22 @@ O **PrazoCerto** foi desenvolvido aplicando os princípios de ***Privacy by Desi
 ## Parte 5 — Simulação Financeira, Tributária, Comercial e Go-to-Market (Item 18.2.18)
 
 ### 34. Pesquisa Tributária e Cenários Financeiros
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Enquadramento no **Simples Nacional**, cálculo do **Fator R** ($\ge 28\% \rightarrow$ **Anexo III com alíquota de 6,0%** vs. $< 28\% \rightarrow$ Anexo V com 15,5%), discussão estratégica do pró-labore e incidência de ISS municipal. *(Dica: consultar a Seção 5 do `Plano_Formalizacao_PrazoCerto.pdf`).*
+
+O Simples Nacional é a referência, observados requisitos e atividade efetivamente exercida. Para serviços de software sujeitos ao Fator R, folha e encargos elegíveis divididos pela receita bruta dos 12 meses anteriores determinam o anexo: pelo menos 28% leva ao III; abaixo disso, ao V. Para início de atividade há regras próprias. [Receita Federal](https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/perguntaosn.pdf#page=59)
+
+Folha elegível de R$ 38.904 e receita de R$ 120.000 resultam em 32,42%. Na primeira faixa, as alíquotas nominais são 6% no III e 15,5% no V; outras faixas exigem alíquota efetiva. Sobre R$ 10.000 mensais, a diferença tributária bruta seria R$ 950/mês, antes de custos adicionais de folha. Pró-labore exige orçamento e remunera trabalho; distribuição de lucros não compõe a folha do fator. O ISS integra o DAS na situação ordinária, observadas exceções e retenções. Lucro Presumido e Lucro Real requerem análise específica de bases, encargos e obrigações. [Simples Nacional](https://www8.receita.fazenda.gov.br/SimplesNacional/Documentos/Pagina.aspx?id=3)
 
 ---
 
 ### 35. Precificação e Modelo de Cobrança
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Estrutura do modelo *Freemium*: **Plano Gratuito** (até 50 lotes ativos para validação e aquisição sem barreira) e **Plano Pro** (assinatura mensal recorrente — ex.: R$ 49,90/mês com lotes ilimitados, múltiplos usuários e relatórios de perdas evitadas).
+
+O Gratuito permite até 50 lotes ativos por estabelecimento, com cadastro, farol e antecedência configurável. O Pro tem preço proposto de **R$ 49,90/mês** e previsão de remover o teto e oferecer múltiplos usuários e relatórios financeiros. O código possui campo de plano e limite gratuito; contratação, mudança de plano, pagamento, múltiplos usuários e relatórios financeiros ainda precisam ser desenvolvidos. O preço e a disposição a pagar devem ser testados com clientes reais. Para cobrir a mensalidade, o cliente precisaria obter R$ 49,90 de contribuição adicional, considerada a margem após custos e descontos.
 
 ---
 
 ### 36. Simulação da Primeira Operação Comercial
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Simulação passo a passo da primeira venda de assinatura do Plano Pro: valor bruto faturado, emissão da Nota Fiscal de Serviços Eletrônica (NFS-e) na Prefeitura de Lavras, desconto do tributo (6,0% no Anexo III do Simples Nacional), taxa do meio de pagamento (PIX/cartão) e margem líquida resultante.
+
+Para uma mensalidade de R$ 49,90, a operação prevê emissão de NFS-e pelo prestador e pagamento por cartão. Sem folha elegível, na primeira faixa do Anexo V, DAS de 15,5% representa R$ 7,73; cartão a 4,98% representa R$ 2,49. A contribuição é **R$ 39,68 por assinatura**, ou aproximadamente 79,52%, antes de custos fixos. Para dez mensalidades: receita de R$ 499,00, DAS de R$ 77,30, taxas de R$ 24,90 e contribuição de R$ 396,80. Após R$ 450 de custos fixos, o resultado é -R$ 53,20. A [tarifa de referência](https://www.mercadopago.com.br/blog/links-pagamento-o-que-sao-vantagens) é para cartão à vista com recebimento imediato e pode variar. Não há integração de cobrança nem emissão fiscal no MVP.
 
 ---
 

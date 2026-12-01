@@ -26,7 +26,7 @@
 
 ## 2. Resumo Executivo
 
-O **PrazoCerto** é uma plataforma web *mobile-first* comercializada no modelo *Software as a Service* (SaaS B2B *Freemium*) concebida para resolver uma das dores mais recorrentes e custosas do pequeno varejo alimentício (mercearias, mercados de bairro, padarias e lojas de conveniência): **o prejuízo financeiro causado pelo vencimento despercebido de mercadorias perecíveis nas prateleiras**. Enquanto o controle manual em cadernos ou inspeções visuais falha pela falta de alertas proativos e os sistemas de gestão tradicionais (ERPs) são caros, burocráticos e focados apenas em faturamento fiscal, o **PrazoCerto** atua diretamente na rotina de gôndola. Por meio de um cadastro simplificado de lotes em poucos segundos e de um motor automatizado de cálculo de criticidade (**Sistema de "Farol"** — Verde, Amarelo e Vermelho) com antecedência configurável pela loja, o software destaca visualmente quais itens exigem retirada imediata e quais devem entrar em promoção relâmpago antes que vençam. Validado em campo com comerciantes reais e testado por meio de um MVP funcional construído em Node.js, Express, MySQL e Bootstrap, o empreendimento estrutura-se juridicamente como uma **Sociedade Limitada (LTDA)** de porte **Microempresa (ME)**, optante pelo **Simples Nacional (Anexo III via Fator R)**, combinando um **Plano Gratuito** (até 50 lotes ativos) para aquisição sem atrito e um **Plano Pro** por assinatura mensal recorrente.
+O **PrazoCerto** é uma plataforma web para auxiliar pequenos varejos alimentícios a identificar produtos próximos do vencimento. Seu MVP permite cadastrar lotes e consultar um painel de criticidade com antecedência configurável. Entrevistas e questionário apontam interesse nesse controle, enquanto a redução efetiva de perdas e a disposição a pagar ainda precisam ser medidas. O modelo de negócio prevê uma LTDA de porte ME, com plano gratuito de até 50 lotes ativos e plano Pro por assinatura; contratação e cobrança ainda não estão implementadas. A análise tributária considera o Simples Nacional e os cenários do Fator R.
 
 ---
 
@@ -42,7 +42,7 @@ Nesse cenário, a perda de mercadorias por expiração do prazo de validade cons
 
 Em pequenos estabelecimentos alimentícios, o acompanhamento das datas de validade de centenas de itens perecíveis ainda depende de **inspeções visuais manuais exaustivas** nas gôndolas ou de anotações informais em cadernos e planilhas que rapidamente ficam desatualizadas. Na rotina corrida de reposição e atendimento no balcão, lotes mais antigos frequentemente ficam esquecidos no fundo das prateleiras e só são descobertos quando já estão vencidos.
 
-Por outro lado, os softwares de gestão tradicionais disponíveis no mercado (ERPs de retaguarda e sistemas de frente de caixa/PDV) foram desenhados para processos contáebis e emissão de notas fiscais em computador de mesa. Eles exigem cadastros extensos, treinamento complexo e alto custo de implantação, além de não oferecerem alertas visuais ágeis no celular para quem está circulando pelos corredores da loja.
+Sistemas de gestão tradicionais abrangem processos comerciais amplos e alguns oferecem controle de validade e alertas, inclusive no celular. Nas entrevistas documentadas, porém, foi relatado um sistema que não apresentava diretamente os vencimentos, mantendo a necessidade de conferência manual. A comparação com alternativas está no tópico 9.
 
 * **Frequência e Recorrência:** Diária e semanal, acompanhando o giro contínuo de perecíveis (especialmente laticínios, embutidos, pães e hortifrúti embalados).
 * **Consequências Diretas:**
@@ -76,20 +76,32 @@ A investigação preliminar foi sustentada por evidências secundárias do setor
 ---
 
 ## 7. Validação do Problema
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Objetivo da validação da Entrega 2, metodologia aplicada (entrevistas semiestruturadas presenciais e questionário Google Forms), perfil dos participantes entrevistados e roteiro utilizado (com base em `docs/entrega-02/PrazoCerto-Entrega-2.pdf`).
+
+A investigação procurou compreender a frequência e as consequências do vencimento, as práticas de controle e quem decide sobre mudanças. Entre 5 e 13 de outubro de 2026, a equipe utilizou entrevistas semiestruturadas pelo WhatsApp e questionário fechado pelo Google Forms, também distribuído pelo WhatsApp. O roteiro abordou situações reais, frequência, intensidade, custos, ferramentas, insatisfação e critérios de escolha.
+
+A Entrega 2 declara seis entrevistas e quatro respostas ao questionário, mas há registros de apenas **três entrevistas e quatro respostas**: sete interações verificáveis de pessoas ligadas ao varejo alimentar e à gestão, estoque ou reposição. O mínimo de oito interações válidas previsto na seção 15.2 do edital ainda não está comprovado. É necessário realizar e registrar ao menos mais uma interação válida com representante do público-alvo. Os registros devem ser anonimizados antes da divulgação externa.
 
 ---
 
 ## 8. Evidências e Aprendizados
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Síntese das entrevistas e respostas do formulário, principais achados, padrões identificados, hipóteses confirmadas/refinadas, personas representativas e decisão do grupo de prosseguir para o MVP.
+
+As entrevistas registradas mostram inspeção visual e anotações convivendo com sistemas gerais de estoque. Em uma mercearia, houve relato de descarte recorrente e anotações esquecidas; em uma padaria, um sistema consultava o estoque, mas a conferência de datas era manual. Na conveniência pesquisada, com menor presença de perecíveis, o problema apareceu com menor frequência. No formulário, três de quatro respondentes indicaram fazer promoções ou descontos para itens próximos do vencimento; as ações podiam se sobrepor.
+
+O problema de perdas e a necessidade de controle acionável encontram apoio nos registros, com intensidade variável. A hipótese de que o proprietário é sempre o único decisor é parcialmente sustentada: gestores e funcionários também participam da rotina. A preferência por antecedência única foi revista em favor de configuração ajustável. O efeito dos alertas sobre perdas e vendas, assim como a disposição a pagar, permanece por medir. O público prioritário reúne responsáveis por estoque e reposição em mercearias, padarias e mercados com perecíveis. A decisão foi **prosseguir com ajustes**, priorizando lista clara, baixo esforço e antecedência configurável.
 
 ---
 
 ## 9. Concorrentes e Alternativas
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Comparativo das 5 alternativas/concorrentes diretos e indiretos analisados na Entrega 2 (solução, público, funcionalidades, preço, pontos fortes, limitações e oportunidade percebida para o PrazoCerto).
+
+| Alternativa e público | Problema, acesso e receita | Pontos fortes e limites para a oportunidade |
+| :--- | :--- | :--- |
+| [Bling](https://ajuda.bling.com.br/hc/pt-br/articles/36890222877847-Como-receber-notifica%C3%A7%C3%A3o-de-lote-pr%C3%B3ximo-ao-vencimento-no-Bling), pequenos negócios | ERP online por assinatura; estoque, lotes e notificação configurável. Preços por plano. | Integra gestão e alertas; requer cadastro e configuração. Há espaço para uma jornada centrada no farol. |
+| [Omie](https://www.omie.com.br/segmentos), pequenas e médias empresas | ERP em nuvem por assinatura, com estoque e lotes; ERP Padrão anunciado a partir de R$ 309/mês. | Integra compras e estoque; o [controle de lotes](https://ajuda.omie.com.br/pt-BR/articles/11963101-ativando-o-controle-de-lote-e-validade-no-produto) exige ativação e se limita a produtos simples. Os escopos são diferentes. |
+| [Olist/Tiny](https://ajuda.olist.com/pt_BR/produtos/modulo-de-produtos), comércio e operações digitais | ERP online por assinatura para vendas e estoque; lotes e validade a partir do plano Construa. Preço por plano. | Integra operação comercial; o recurso depende do plano. PrazoCerto busca entrada simples para controle de validade. |
+| [TOTVS Varejo / Minha Gestão de Lojas](https://produtos.totvs.com/aplicativo/minha-gestao-de-lojas/), supermercados | ERP integrado a aplicativo para tarefas de validade e sugestão de rebaixa. Preço sob consulta. | Possui fluxo móvel e relatórios; depende de integração ao ERP. O PrazoCerto propõe uso independente, ainda sem integração de estoque. |
+| [Linx para conveniência](https://www.linx.com.br/segmentos/conveniencia/), lojas de conveniência | Sistema de gestão comercial para a loja; oferta e preços sob consulta. | Abrange processos comerciais amplos; aderência e implantação devem ser avaliadas com o fornecedor. O PrazoCerto concentra-se na validade. |
+
+Planilhas, papel e inspeção visual são alternativas indiretas de baixo desembolso, mas dependem de atualização frequente. A existência de alertas em ERPs impede afirmar exclusividade. O diferencial pretendido é facilitar o uso cotidiano, hipótese sujeita à comparação com usuários. Fontes consultadas em 30/11/2026; condições comerciais podem mudar.
 
 ---
 
@@ -248,8 +260,12 @@ O feedback empírico obtido durante os 5 testes de usabilidade foi convertido di
 ---
 
 ## 21. Viabilidade Mercadológica
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Análise da demanda recorrente no pequeno varejo alimentício, disposição de uso observada nas validações e diferencial competitivo frente aos sistemas tradicionais.
+
+O público prioritário são estabelecimentos com perecíveis e reposição frequente. Os registros locais mostram interesse em listas e alertas, mas a amostra não permite estimar demanda regional nem disposição a pagar. A conveniência pesquisada indica que a intensidade da dor varia com o mix de produtos.
+
+Como referência setorial, a [ABRAS](https://static.abras.com.br/pdf/perdas2021.pdf) estimou perdas gerais de 1,79% do faturamento bruto dos supermercados em 2020; esse índice inclui causas diversas e não mede perdas por validade nem o efeito do PrazoCerto. Pesquisa do [Sebrae](https://bibliotecas.sebrae.com.br/chronus/ARQUIVOS_CHRONUS/bds/bds.nsf/ab9bb501c8904a780096e107a93aeace/%24File/19680.pdf) encontrou uso de softwares ou aplicativos de gestão por 44% dos pequenos negócios pesquisados em 2020. O dado sugere familiaridade com software, sem comprovar compra do PrazoCerto. A oferta Omie a partir de R$ 309/mês é uma referência para um ERP mais amplo, não prova de aceitação de R$ 49,90.
+
+Para avaliar adoção e valor, acompanhar cadastros, uso semanal, conversão ao Pro e cancelamentos; registrar em períodos comparáveis quantidades e valores de produtos vencidos e vendidos em promoção, com linha de base quando possível. O MVP não registra custo dos produtos e não calcula perda financeira evitada. Os resultados dessas medições ainda não estão disponíveis.
 
 ---
 
@@ -280,8 +296,18 @@ O MVP do **PrazoCerto** foi projetado sob uma arquitetura cliente-servidor enxut
 ---
 
 ## 24. Viabilidade Financeira Inicial
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Custos fixos mensais estimados (hospedagem cloud, banco MySQL, domínio, contabilidade), projeção de receita no 1º ano (R$ 120.000,00/ano — R$ 10.000,00/mês) e cálculo do Ponto de Equilíbrio (*Break-even*).
+
+O orçamento mensal considera hospedagem de R$ 40, MySQL de R$ 80, domínio de R$ 4, contabilidade de R$ 250 e reserva operacional de R$ 76, totalizando **R$ 450**. São estimativas sem pró-labore, encargos sobre pessoal, aquisição de clientes ou investimento inicial; esses itens elevam o ponto de equilíbrio. A infraestrutura deve ser cotada antes da contratação.
+
+Ao preço de R$ 49,90, sem folha elegível, o cenário-base usa o Anexo V, com DAS de 15,5% e cartão de 4,98%. A contribuição é R$ 39,68 por assinatura, após arredondamento, e `450 / 39,68` resulta em **12 assinaturas/mês**, arredondadas para cima. No Anexo III, condicionado ao Fator R e à folha necessária, o DAS de 6% gera contribuição de R$ 44,42 e equilíbrio operacional parcial de 11 assinaturas; deve-se somar a folha e os encargos ao custo antes de calcular o equilíbrio completo. Os percentuais dependem do enquadramento e faixa de receita.
+
+| Assinaturas/mês | Receita bruta | Contribuição após DAS e cartão | Resultado após custos fixos |
+| ---: | ---: | ---: | ---: |
+| 10 | R$ 499,00 | R$ 396,80 | -R$ 53,20 |
+| 30 | R$ 1.497,00 | R$ 1.190,40 | R$ 740,40 |
+| 60 | R$ 2.994,00 | R$ 2.380,80 | R$ 1.930,80 |
+
+No primeiro ano, uma carteira de 10 assinaturas no primeiro mês, crescendo duas por mês até 32, soma 252 mensalidades, receita bruta de R$ 12.574,80 e resultado operacional estimado de R$ 4.599,36. A meta de R$ 120.000 exigiria cerca de 2.405 mensalidades no ano e não é a projeção-base. Os resultados não incluem os custos omitidos acima.
 
 ---
 
@@ -293,7 +319,7 @@ Para viabilizar a comercialização regular do software **PrazoCerto** no modelo
 Embora o Microempreendedor Individual (MEI) ofereça baixa carga tributária fixa, sua adoção é juridicamente inviável para o **PrazoCerto** por três motivos objetivos:
 1. **Vedação à Pluralidade de Sócios:** O MEI é empresário individual e não permite sociedade entre os **4 cofundadores** do projeto (art. 18-A da LC nº 123/2006);
 2. **Restrição de Atividade (CNAE):** As ocupações permitidas ao MEI (Anexo XI da Resolução CGSN nº 140/2018) não contemplam os códigos CNAE de desenvolvimento e licenciamento de programas de computador (`6203-1/00` e `6202-3/00`);
-3. **Teto de Faturamento e Escalabilidade:** O limite anual padrão vigente do MEI (R$ 81.000,00/ano) é incompatível com a projeção de receita de R$ 120.000,00 no primeiro ano de operação da startup. *(Nota de acompanhamento legislativo: embora o PLP 25/2026 — em tramitação na Comissão de Finanças e Tributação (CFT) da Câmara dos Deputados — discuta a ampliação do teto do MEI para R$ 140.000,00, a proibição de sócios e a exclusão dos CNAEs de engenharia de software mantêm o MEI inviável para a equipe).*
+3. **Teto de Faturamento e Escalabilidade:** O limite depende do ano e das regras de início de atividade. O [PLP 25/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602924) trata de software no MEI, não do aumento do teto. A [LC 238/2026](https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-238-21-outubro-2026-800071-publicacaooriginal-181678-pl.html) prevê R$ 110.000 em 2027 e R$ 140.000 a partir de 2028, observadas as condições legais. A pluralidade de sócios permanece incompatível com o MEI.
 
 ---
 
@@ -327,7 +353,7 @@ O capital social inicial simulado da **PrazoCerto Sistemas Ltda.** foi fixado em
 ### Síntese das Regras de Governança (Contrato Social e Acordo de Fundadores)
 As minutas completas encontram-se arquivadas na pasta `docs/entrega-05/` e estabelecem:
 * **Administração e Pró-Labore:** A administração cabe aos sócios designados em contrato, com possibilidade de retirada de pró-labore conforme disponibilidade de caixa e planejamento tributário, e distribuição de lucros proporcional às quotas (25% cada);
-* **Vesting e Saída de Sócios (*Cliff* e *Vesting*):** Cláusula de permanência mínima (*cliff* de 12 meses e *vesting* total em 36 meses) no Acordo de Fundadores, garantindo que, caso um sócio deixe a operação antecipadamente, suas quotas não adquiridas possam ser recompradas pelos sócios remanescentes pelo valor patrimonial, protegendo a continuidade do negócio;
+* **Vesting e Saída de Sócios (*Cliff* e *Vesting*):** O Acordo de Fundadores prevê permanência mínima (*cliff* de 12 meses e *vesting* total em 36 meses), com recompra das quotas não consolidadas pelo valor nominal;
 * **Propriedade Intelectual e Confidencialidade:** Cessão integral dos direitos patrimoniais do código-fonte do **PrazoCerto** para a pessoa jurídica da sociedade, acompanhada de cláusula de sigilo e não concorrência.
 
 ---
@@ -358,7 +384,7 @@ O procedimento simulado para abertura da **PrazoCerto Sistemas Ltda.** no munic�
 5. **Dispensa de Inscrição Estadual (SEF/MG):** Como a empresa presta exclusivamente serviços de licenciamento de software (incidência de ISS) sem circulação física de mercadorias (ICMS), há dispensa automática de Inscrição Estadual na Secretaria de Estado de Fazenda de Minas Gerais;
 6. **Inscrição Municipal e Habilitação de NFS-e (Prefeitura de Lavras):** Cadastro mobiliário junto à Secretaria Municipal de Fazenda de Lavras para recolhimento do ISS e liberação do sistema emissor de Nota Fiscal de Serviços Eletrônica (NFS-e) para faturamento das assinaturas;
 7. **Alvará de Funcionamento / Dispensa de Licenciamento (Lei da Liberdade Econômica):** Por exercer atividade exclusivamente digital de desenvolvimento de software (classificada como **Baixo Risco** pela Resolução CGSIM nº 51/2019 e legislação estadual mineira), a empresa obtém dispensa de vistoria prévia para início imediato das operações;
-8. **Opção pelo Simples Nacional e Abertura de Conta Bancária PJ:** Solicitação de enquadramento no Simples Nacional em até 30 dias após o último deferimento de inscrição (com planejamento do Fator R para tributação no Anexo III) e abertura de conta corrente empresarial para recebimento das mensalidades.
+8. **Opção pelo Simples Nacional e Abertura de Conta Bancária PJ:** Para empresa nova, manifestar opção no MAT/Redesim simultaneamente à inscrição no CNPJ, sujeito a requisitos e deferimento, e abrir conta PJ. [Receita Federal](https://www8.receita.fazenda.gov.br/SIMPLESNACIONAL/noticias/NoticiaCompleta.aspx?id=b6a7c2ab-c423-43a3-8253-c498bb49983a)
 
 ---
 
@@ -374,7 +400,7 @@ Para proteger a identidade comercial do empreendimento em território nacional, 
    * **Classe NCL 09 (Secundária — Aplicativos):** *Programas de computador e aplicativos móveis baixáveis para controle de validade de mercadorias, leitura de lotes e alertas de vencimento.*
    * **Classe NCL 35 (Complementar — Gestão Comercial):** *Serviços de assessoria e informações computadorizadas para gestão comercial de estoques e controle de perdas no comércio varejista.*
 3. **Diagnóstico da Pesquisa de Anterioridade e Estratégia de Registro:**
-   * Termos isolados como *"Prazo"* ou *"Certo"* são de uso comum, mas a expressão composta **"PrazoCerto"** aplicada especificamente a software de monitoramento preventivo de validade no pequeno varejo alimentício apresenta **distintividade suficiente** nas Classes 09 e 42 (não se confundindo com marcas de serviços financeiros ou jurídicos em outras classes, pelo **Princípio da Especialidade**).
+   * A disponibilidade e a distintividade da expressão **"PrazoCerto"** nas classes pretendidas dependem de busca documentada e exame do INPI; a proteção não está assegurada. [INPI](https://www.gov.br/inpi/pt-br/servicos/marcas/guia-basico/guia-basico)
    * **Estratégia preventiva:** Protocolar o pedido no sistema **e-Marcas do INPI** como **"PrazoCerto Gestão de Validade"** (marca mista) titularizada pela pessoa jurídica **PrazoCerto Sistemas Ltda.**, usufruindo do **desconto de 60% nas taxas federais (GRU) concedido pelo INPI às Microempresas (ME)**.
 
 ---
@@ -433,20 +459,24 @@ O **PrazoCerto** foi desenvolvido aplicando os princípios de ***Privacy by Desi
 ---
 
 ## 34. Pesquisa Tributária e Cenários Financeiros
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Escolha do **Simples Nacional**, comparação com Lucro Presumido e Lucro Real, cálculo detalhado do **Fator R** ($\text{Folha R\$ 38.904,00} \div \text{Receita R\$ 120.000,00} = 32{,}42\% \ge 28\% \Rightarrow$ **Anexo III com alíquota de 6,0%**), discussão da economia gerada pelo planejamento do pró-labore (R$ 771,69/mês ou R$ 9.260,28/ano) e distribuição isenta de lucros.
+
+O Simples Nacional é a referência para a LTDA de pequeno porte, respeitados requisitos de opção e classificação das receitas. Para serviços de software sujeitos ao Fator R, divide-se a folha e encargos elegíveis pela receita bruta nos 12 meses anteriores: resultado igual ou superior a 28% leva ao Anexo III; inferior, ao Anexo V. Há regras próprias para início de atividade. A [Receita Federal](https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/perguntaosn.pdf#page=59) esclarece composição da folha e cálculo.
+
+Com folha elegível de R$ 38.904 e receita de R$ 120.000, o fator é 32,42%. Na primeira faixa, as alíquotas nominais são 6% no III e 15,5% no V; em outras faixas calcula-se a alíquota efetiva. Sobre R$ 10.000 mensais, a diferença tributária bruta é R$ 950/mês, antes do custo adicional da folha e encargos. Pró-labore deve corresponder a trabalho e integrar o orçamento; distribuição de lucros não compõe a folha do Fator R. ISS integra o DAS na situação ordinária, observadas exceções e retenções. Lucro Presumido e Lucro Real exigem análise específica das bases, encargos e obrigações. [Simples Nacional](https://www8.receita.fazenda.gov.br/SimplesNacional/Documentos/Pagina.aspx?id=3)
 
 ---
 
 ## 35. Precificação e Modelo de Cobrança
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Detalhamento da estratégia *Freemium* (Plano Gratuito limitado a 50 lotes ativos vs. Plano Pro por assinatura mensal recorrente de R$ 49,90/mês).
+
+O plano gratuito permite até 50 lotes ativos por estabelecimento e oferece cadastro, farol e configuração de antecedência. O Pro tem preço proposto de **R$ 49,90 por mês**, com previsão de lotes sem o teto gratuito, múltiplos usuários e relatórios financeiros de perdas evitadas. A aplicação possui campo de plano e aplica o limite gratuito, mas contratação, alteração de plano, cobrança, múltiplos usuários e relatórios financeiros ainda precisam ser desenvolvidos.
+
+O preço busca ser acessível diante de sistemas de escopo mais amplo e deve ser testado com clientes reais. A assinatura exige R$ 49,90 de contribuição adicional mensal do cliente para se pagar; recuperar R$ 49,90 em vendas não implica o mesmo ganho, pois existem custos de mercadorias e descontos. Disposição a pagar e retorno permanecem hipóteses de validação.
 
 ---
 
 ## 36. Simulação da Primeira Operação Comercial
-> **[PREENCHER — Responsável: Gabriel Coelho]**  
-> *O que inserir aqui:* Simulação financeira da venda das primeiras assinaturas do Plano Pro (emissão de NFS-e em Lavras/MG, receita bruta, desconto de 6,0% do DAS no Anexo III, taxa de meio de pagamento e margem líquida por cliente).
+
+Para uma mensalidade de R$ 49,90, a operação prevê emissão de NFS-e pelo prestador e pagamento por cartão. Sem folha elegível, na primeira faixa do Anexo V, o DAS estimado é R$ 7,73 (15,5%); à taxa de cartão de 4,98%, o processamento é R$ 2,49. Restam **R$ 39,68 por assinatura**, ou aproximadamente 79,52% da receita, antes dos custos fixos. Para dez mensalidades: receita de R$ 499,00, DAS de R$ 77,30, taxas de R$ 24,90 e contribuição de R$ 396,80. Após R$ 450 de custos fixos, o resultado é -R$ 53,20. A emissão fiscal e o recolhimento obedecem às regras aplicáveis. A [tarifa de referência](https://www.mercadopago.com.br/blog/links-pagamento-o-que-sao-vantagens) é para cartão à vista com recebimento imediato e pode variar. Não há integração de cobrança ou NFS-e no MVP.
 
 ---
 
@@ -472,7 +502,7 @@ O **PrazoCerto** foi desenvolvido aplicando os princípios de ***Privacy by Desi
 
 1. **Segurança da Informação Aplicada ao Código:**
    * **Criptografia de Senhas:** Utilização do algoritmo `bcryptjs` com geração de *salt* aleatório de 10 rodadas no momento do registro (`authController.js`), tornando inviável a recuperação da senha original mesmo em caso de vazamento do banco.
-   * **Autenticação *Stateless* com JWT:** Sessões autenticadas por tokens JSON Web Token assinados com chave secreta de ambiente (`process.env.JWT_SECRET`) e tempo de expiração definido (`expiresIn: '8h'`), compatível com a jornada de um turno de trabalho no varejo.
+   * **Autenticação *Stateless* com JWT:** Tokens têm expiração de sete dias. O código utiliza `JWT_SECRET` e possui uma chave padrão de desenvolvimento quando a variável não está definida; para implantação, é necessário configurar segredo próprio.
    * **Prevenção contra *SQL Injection*:** 100% das consultas SQL utilizam *Prepared Statements* / consultas parametrizadas (`pool.query('SELECT ... WHERE id = ?', [id])`), neutralizando ataques de injeção de SQL.
    * **Segregação de Segredos:** Credenciais de banco de dados e chaves JWT são mantidas exclusivamente no arquivo `.env` (ignorado pelo controle de versão via `.gitignore`), disponibilizando-se apenas o modelo `.env.example`.
 2. **Acessibilidade Visual e Ergonomia Mobile (*Design Inclusivo*):**
@@ -514,7 +544,7 @@ O desenvolvimento do **PrazoCerto** demonstrou na prática como a engenharia de 
 
 Ao longo das etapas da disciplina, a equipe partiu da investigação empírica junto a comerciantes locais, estruturou um modelo de negócio *SaaS Freemium* aderente à realidade financeira das micro e pequenas empresas e construiu um Mínimo Produto Viável funcional, seguro e responsivo (*mobile-first*). Os 5 testes de usabilidade realizados com representantes do público-alvo confirmaram não apenas a facilidade de operação do **Sistema de "Farol"**, mas também a importância de evoluir o produto a partir do uso real — evidenciada pela incorporação dos botões rápidos de antecedência para uso com uma mão só e pela refatoração transacional para baixas parciais de lotes.
 
-Por fim, o estudo de viabilidade técnica, tributária (Simples Nacional via Fator R) e societária (constituição simulada como Sociedade Limitada — LTDA de porte Microempresa em Lavras/MG) comprova que o empreendimento possui fundamentos jurídicos, operacionais e econômicos sólidos para avançar da validação acadêmica para a operação comercial real no mercado varejista.
+Por fim, os estudos técnico, tributário e societário identificam condições e custos para avançar. Permanecem necessários o registro da interação adicional, a medição de adoção e impacto, a validação do preço e a confirmação dos custos e do enquadramento antes de uma operação comercial.
 
 ---
 
