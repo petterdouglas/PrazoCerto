@@ -100,20 +100,45 @@ Planilhas, papel e inspeção visual são alternativas indiretas de baixo desemb
 ---
 
 ## 10. Proposta de Valor
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Segmento prioritário, problema prioritário, necessidade central, declaração da proposta de valor, benefício principal, diferenciais e justificativa baseada nas evidências da Entrega 2 (com base na Entrega 3).
+
+- **Segmento Prioritário:** Mercearias, padarias, minimercados e lojas de conveniência de bairro com operação diária de produtos perecíveis e reposição frequente[cite: 30, 32].
+- **Problema Prioritário:** Descarte de mercadorias vencidas e perda do tempo ideal para promoções preventivas devido ao controle visual manual ou a sistemas que não priorizam visualmente o risco de vencimento.
+- **Necessidade Central:** Identificar com rapidez, diretamente no celular e na rotina da loja, quais lotes estão próximos do vencimento ou já vencidos para agir antes da perda.
+- **Proposta de Valor:** O **PrazoCerto** é uma plataforma web *mobile-first* de controle preventivo de validade que organiza os lotes por criticidade com o **Sistema de Farol** (Vermelho, Amarelo e Verde) e antecedência configurável, ajudando o pequeno varejo a evitar perdas por vencimento sem a complexidade de um ERP tradicional[cite: 30, 32].
+- **Benefício Principal:** Redução de perdas por expiração do prazo de validade por meio de alertas visuais que orientam ações preventivas (como promoções relâmpago) e baixas de estoque[cite: 30, 32].
+- **Diferenciais:**
+  - **Operação *mobile-first* no corredor da loja:** Cadastro, consulta e baixa rápida no smartphone, com atalhos de antecedência (7, 10 e 15 dias) e suporte a baixa parcial por quantidade;
+  - **Foco exclusivo na rotina de validade:** Sem módulos burocráticos ou longos ciclos de implantação;
+  - **Modelo *Freemium* acessível:** Entrada gratuita até 50 lotes ativos e plano Pro proposto a R$ 49,90/mês[cite: 30, 32].
+- **Justificativa nas Evidências:** As entrevistas e o formulário da Entrega 2 indicaram controle manual ou apoio parcial de sistemas, além do uso de promoções ou descontos para itens próximos do vencimento, motivando o ajuste para antecedência configurável e foco na simplicidade operacional.
 
 ---
 
 ## 11. Modelo de Negócio (Business Model Canvas)
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Os **9 blocos completos do Business Model Canvas** (1. Segmentos de Clientes; 2. Proposta de Valor; 3. Canais; 4. Relacionamento com Clientes; 5. Fontes de Receita — Freemium/Pro; 6. Recursos-Chave; 7. Atividades-Chave; 8. Parceiros-Chave; 9. Estrutura de Custos) + imagem/tabela visual do quadro Canvas.
+
+O modelo de negócio do **PrazoCerto** estrutura-se como um **SaaS B2B** de operação enxuta, combinando aquisição gratuita até 50 lotes ativos com assinatura mensal no Plano Pro (R$ 49,90/mês)[cite: 29, 30, 32].
+
+| Parceiros-Chave | Atividades-Chave | Proposta de Valor | Relacionamento com Clientes | Segmentos de Clientes |
+| :--- | :--- | :--- | :--- | :--- |
+| Associações comerciais locais (ex.: ACIL), escritórios de contabilidade, provedores de hospedagem em nuvem e banco de dados, e meios de pagamento. | Desenvolvimento e evolução contínua do MVP/SaaS, ativação e onboarding de lojas, suporte próximo e melhoria baseada no feedback de uso. | Controle antecipado de validade por meio de plataforma web *mobile-first* com **Sistema de Farol** configurável para reduzir perdas no pequeno varejo. | Onboarding assistido na entrada, suporte direto via WhatsApp Business e comunicação próxima pelos fundadores. | Mercearias, padarias, minimercados e lojas de conveniência de bairro com perecíveis e reposição frequente. |
+| **—** | **Recursos-Chave** | **—** | **Canais** | **—** |
+| — | Aplicação web e API em nuvem, banco de dados relacional multi-loja, código-fonte do motor do Farol e equipe fundadora de 4 integrantes. | — | Abordagem presencial em lojas locais, aplicação web responsiva, indicação entre comerciantes e entidades locais. | — |
+
+| Estrutura de Custos | Fontes de Receita |
+| :--- | :--- |
+| Hospedagem web, banco de dados MySQL, domínio, contabilidade, tributos (Simples Nacional), taxas de meio de pagamento e ações de aquisição de clientes (sem pró-labore ou encargos de pessoal na estimativa inicial). | Modelo *Freemium*: **Plano Gratuito** (até 50 lotes ativos para adoção e teste na rotina) e **Plano Pro** (assinatura mensal proposta de R$ 49,90/mês para ampliar capacidade e recursos previstos, ainda pendentes de implementação comercial). |
 
 ---
 
 ## 12. Personal Business Model Canvas
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Reflexão do Personal BMC da equipe de 4 integrantes relacionando: competências, recursos disponíveis, conhecimentos, rede de contatos, limitações, apoios, benefícios esperados e esforços necessários.
+
+O quadro abaixo sintetiza o **Personal Business Model Canvas** da equipe atual de **4 integrantes ativos** (Gabriel Coelho Costa, Heitor Ramos Vieira Rocha, Lucas Reis Silvino e Petter Douglas Rodrigues Araújo)[cite: 28, 30]:
+
+| Parceiros / Apoios | Atividades / Esforços | Proposta de Valor Pessoal | Relacionamento / Rede | Segmentos / Benefícios |
+| :--- | :--- | :--- | :--- | :--- |
+| Professor da disciplina (Johnatan Oliveira), mentoria e ambiente acadêmico da UFLA, e comerciantes locais participantes das validações. | Conciliar atividades acadêmicas (*part-time*) com desenvolvimento do MVP, testes com usuários, redação técnica/gerencial e prospecção inicial em Lavras. | Desenvolver e validar um produto SaaS funcional do problema real ao MVP, unindo engenharia de software, análise de negócio e execução em equipe. | Rede universitária da UFLA e contato direto com donos, gerentes e repositores do comércio de bairro em Lavras e região. | Formação prática em empreendedorismo e software, portfólio de produto real e base para eventual continuidade do projeto. |
+| **—** | **Recursos e Competências** | **—** | **Limitações** | **—** |
+| — | Competências em desenvolvimento web *full-stack*, banco de dados relacional, modelagem de processos, UX, análise de viabilidade e gestão de repositório. | — | Tempo disponível *part-time* dividido com outras disciplinas, orçamento inicial restrito e ausência de cobrança/integrações no MVP. | — |
 
 ---
 
@@ -283,11 +308,27 @@ O MVP do **PrazoCerto** foi projetado sob uma arquitetura cliente-servidor enxut
 
 ---
 
-## 23. Viabilidade Operacional
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Como a equipe de 4 sócios manterá a operação do SaaS no dia a dia (onboarding self-service, suporte enxuto via WhatsApp, monitoramento e evolução da plataforma).
+### 23. Viabilidade Operacional
+
+A operação diária do **PrazoCerto** foi estruturada para ser enxuta, padronizada e compatível com a dedicação inicial da equipe de **4 sócios cofundadores** (*PrazoCerto Sistemas Ltda.*), mantendo a estrutura de custos fixos prevista em **R$ 450,00/mês** (Seção 24) sem necessidade de contratação imediata de equipe de atendimento ou infraestrutura física.
+
+1. **Divisão Operacional entre os Sócios:**
+   Conforme definido no Acordo de Fundadores, cada sócio lidera uma frente operacional específica: **Heitor Ramos Vieira Rocha** (Operações, Mercado & Crescimento — aquisição de lojas, onboarding e suporte), **Gabriel Coelho Costa** (Produto & Finanças — precificação, faturamento e acompanhamento financeiro), **Lucas Reis Silvino** (Qualidade, UX & Conformidade Jurídica — testes com usuários e governança) e **Petter Douglas Rodrigues Araújo** (Arquitetura & Engenharia — infraestrutura em nuvem, banco de dados e evolução técnica).
+
+2. **Onboarding Rápido e *Self-Service* Assistido:**
+   Como a plataforma é uma aplicação web responsiva (*mobile-first*), o lojista não precisa instalar aplicativos nem configurar servidores locais. A ativação da conta leva menos de cinco minutos diretamente pelo navegador do celular: basta criar o estabelecimento, escolher a antecedência do alerta amarelo (atalhos de 7, 10 ou 15 dias) e registrar os primeiros lotes. Nos primeiros clientes em Lavras, esse processo será acompanhado presencialmente pela equipe comercial para garantir que o estoque crítico inicial já fique cadastrado.
+
+3. **Suporte Enxuto e Próximo via WhatsApp Business:**
+   O atendimento ao cliente será centralizado em um canal oficial de **WhatsApp Business** operado diretamente pelos fundadores em escala de revezamento em horário comercial. Esse formato elimina custos com ferramentas complexas de *help desk* na fase inicial, oferece resposta rápida em linguagem acessível ao pequeno varejista e funciona como canal contínuo de coleta de sugestões de melhoria.
+
+4. **Monitoramento Técnico e Evolução Contínua:**
+   Por adotar arquitetura SaaS centralizada (*multi-tenant* lógico isolado por `estabelecimento_id`), uma única implantação em nuvem atende simultaneamente todos os estabelecimentos assinantes. O monitoramento de disponibilidade da aplicação e do banco MySQL será realizado por meio dos logs do servidor e alertas automáticos da plataforma PaaS, enquanto correções e novas funcionalidades seguem fluxo incremental versionado no GitHub sem interromper a operação das lojas.
+
+5. **Capacidade de Escala:**
+   Com o fluxo padronizado de autoatendimento e suporte via WhatsApp, os 4 sócios conseguem operar confortavelmente uma base inicial de **10 a 50 estabelecimentos ativos** em regime *part-time*, atingindo com folga o ponto de equilíbrio operacional (12 assinaturas Pro) antes de demandar ampliação de equipe.
 
 ---
+
 
 ## 24. Viabilidade Financeira Inicial
 
@@ -474,22 +515,52 @@ Para uma mensalidade de R$ 49,90, a operação prevê emissão de NFS-e pelo pre
 
 ---
 
-## 37. Estratégia Inicial de Entrada no Mercado
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Estratégia *Go-to-Market* para conquistar os primeiros 10 a 20 pequenos varejos em Lavras/MG (visitas presenciais com demonstração no celular, entrada via Plano Gratuito e parcerias locais).
+### 37. Estratégia Inicial de Entrada no Mercado (Go-to-Market)
+
+A estratégia de entrada no mercado (*Go-to-Market*) do **PrazoCerto** prioriza validação comercial rápida, baixo custo de aquisição e proximidade geográfica, com a meta de conquistar os **primeiros 10 a 20 estabelecimentos ativos em Lavras (MG) e região** nos primeiros meses de operação.
+
+1. **Perfil de Cliente Ideal (ICP Inicial):**
+   Mercearias de bairro, padarias, minimercados e lojas de conveniência independentes situados em Lavras (MG), com alta rotatividade de produtos perecíveis (laticínios, frios, panificação, bebidas e mercearia seca de giro curto) e que atualmente controlam validades de forma visual ou em anotações manuais.
+
+2. **Canais e Táticas de Aquisição:**
+   - **Prospecção Presencial Consultiva (Venda Direta Local):** Visitas presenciais aos estabelecimentos em horários de menor movimento no caixa (meio da manhã ou meio da tarde). Em uma abordagem objetiva de 5 a 10 minutos, o fundador demonstra o **Sistema de Farol** diretamente no smartphone do lojista e realiza o cadastro assistido de 5 a 10 lotes críticos da prateleira na hora, gerando percepção imediata de utilidade.
+   - **Adoção sem Fricção via Modelo *Freemium* (*Product-Led Growth*):** O **Plano Gratuito (até 50 lotes ativos)** elimina a barreira financeira inicial e dispensa cartão de crédito no cadastro. O lojista experimenta o sistema na rotina real e, ao comprovar a redução de perdas e ultrapassar o limite de 50 lotes ativos, migra naturalmente para o **Plano Pro (R$ 49,90/mês)**.
+   - **Parcerias Institucionais e Rede de Indicação:** Articulação com entidades locais — como a **Associação Comercial, Industrial e de Serviços de Lavras (ACIL)** e escritórios de contabilidade que atendem microempresas varejistas — para divulgação da solução entre associados, somada a um programa simples de indicação entre comerciantes (concessão de 1 mês gratuito no Plano Pro para cada loja indicada que ativar assinatura).
+
+3. **Funil Comercial Inicial:**
+   `Visita presencial / Indicação` $\rightarrow$ `Cadastro gratuito e ativação dos primeiros lotes` $\rightarrow$ `Uso semanal do Painel Farol e registro de baixas` $\rightarrow$ `Conversão para o Plano Pro ao atingir > 50 lotes ou demandar múltiplos usuários`.
 
 ---
 
-## 38. Métricas
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Indicadores de desempenho do negócio (CAC, LTV, Churn Rate, Taxa de Conversão Gratuito $\rightarrow$ Pro e perdas evitadas pelos lojistas).
+### 38. Métricas do Negócio
+
+Para acompanhar a tração comercial, a retenção da base e a entrega real de valor ao lojista, a gestão do **PrazoCerto** monitorará seis indicadores-chave de desempenho (KPIs):
+
+| Indicador (KPI) | Fórmula / Definição Operacional | Meta Inicial / Referência | Frequência |
+| :--- | :--- | :--- | :---: |
+| **CAC (Custo de Aquisição de Cliente)** | $\frac{\text{Despesas comerciais e de divulgação}}{\text{Novos assinantes Pro no período}}$ | $\le \text{R\$ 80,00}$ por cliente (payback $\le 2$ meses) | Mensal |
+| **LTV (*Lifetime Value*)** | $\frac{\text{Ticket Médio (R\$ 49,90)}}{\text{Churn Rate Mensal}}$ | $\ge \text{R\$ 1.247,50}$ brutos ($\text{LTV/CAC} \ge 3\text{x}$) | Trimestral |
+| **Churn Rate (Cancelamento Mensal)** | $\frac{\text{Assinantes Pro cancelados no mês}}{\text{Total de assinantes Pro no início do mês}} \times 100$ | $< 4,0\%$ ao mês (retenção $\ge 25$ meses) | Mensal |
+| **Conversão Gratuito $\rightarrow$ Pro** | $\frac{\text{Lojas que migraram para o Plano Pro}}{\text{Total de lojas ativas no Plano Gratuito}} \times 100$ | $15\%$ a $25\%$ em até 60 dias de uso | Mensal |
+| **Ativação e Uso Semanal (WAU)** | Percentual de lojas cadastradas que registram ou dão baixa em $\ge 1$ lote por semana | $\ge 70\%$ da base ativa | Semanal |
+| **Perdas Evitadas no Estoque** | Quantidade e valor estimado dos lotes baixados como *"Vendido/Promoção"* antes do vencimento | Superar em $\ge 3\text{x}$ o valor da mensalidade (R$ 49,90) | Mensal |
+
+- **Coerência Econômica:** Considerando o ticket de **R$ 49,90/mês** e a margem de contribuição de **R$ 39,68** por assinatura no cenário-base (Anexo V, Seção 36), manter o CAC abaixo de R$ 80,00 garante recuperação do investimento comercial em aproximadamente dois meses e preserva uma relação **LTV/CAC superior a 3:1**, referência adotada para operações SaaS B2B saudáveis.
+- **Métrica-Estrela de Valor (*North Star Metric*):** O acompanhamento de **perdas evitadas** tangibiliza o retorno sobre o investimento (ROI) para o varejista: evitar o descarte de apenas 3 a 5 itens perecíveis por mês já cobre integralmente o custo da assinatura mensal.
 
 ---
 
-## 39. Riscos e Limitações
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Principais riscos mercadológicos, operacionais e técnicos do MVP e ações de mitigação.
+### 39. Riscos e Limitações
 
+A matriz abaixo sintetiza os principais riscos operacionais, comerciais, técnicos e de escopo identificados para o empreendimento, acompanhados de suas respectivas medidas de mitigação:
+
+| Categoria | Risco / Limitação Identificada | Probabilidade | Impacto | Medida de Mitigação |
+| :--- | :--- | :---: | :---: | :--- |
+| **Operacional / Comportamental** | **Falta de disciplina do lojista no cadastro contínuo:** na correria diária da loja, o repositor pode esquecer de registrar novos lotes recebidos, deixando o painel desatualizado. | Alta | Alto | Interface *mobile-first* operável com uma mão, atalhos rápidos de antecedência (7/10/15 dias), onboarding assistido na implantação e inclusão futura de leitura de código de barras via câmera. |
+| **Comercial / Monetização** | **Permanência prolongada no Plano Gratuito:** estabelecimentos menores podem operar indefinidamente abaixo de 50 lotes sem converter para o Plano Pro. | Média | Alto | Calibragem do teto gratuito em 50 lotes ativos (gatilho natural para lojas com giro recorrente) e oferta de recursos exclusivos no Pro (múltiplos usuários, relatórios de perdas evitadas e alertas via WhatsApp). |
+| **Técnico / Infraestrutura** | **Oscilação de internet nos corredores e depósitos:** sinal instável de Wi-Fi ou rede móvel 4G dentro da loja pode dificultar consultas em tempo real. | Média | Médio | Front-end leve sem *bundles* pesados (baixo consumo de dados) e planejamento de cache local / fila de sincronização offline nas próximas versões pós-MVP. |
+| **Escopo do MVP** | **Ausência de integração nativa com PDV/ERP e NF-e:** no estágio atual, a entrada de lotes é manual e não importa XML de notas fiscais de compra. | Alta | Médio | Posicionar o PrazoCerto como ferramenta complementar de implantação imediata (sem depender de troca do sistema de caixa) e priorizar importação de XML no roadmap futuro. |
+| **Gestão / Equipe** | **Disponibilidade *part-time* dos sócios fundadores:** conciliação entre atividades acadêmicas e operação comercial na fase inicial. | Média | Médio | Divisão clara de responsabilidades formalizada no Acordo de Fundadores, arquitetura web única de baixa manutenção e reinvestimento das primeiras receitas recorrentes na operação. |
 ---
 
 ## 40. Privacidade, Segurança, Acessibilidade e Ética
@@ -512,8 +583,15 @@ Para uma mensalidade de R$ 49,90, a operação prevê emissão de NFS-e pelo pre
 ---
 
 ## 41. Uso de Inteligência Artificial (Declaração Obrigatória — Seção 23.1 do Edital)
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Informar: (1) ferramentas de IA generativa utilizadas como apoio; (2) finalidade; (3) atividades em que foram utilizadas (apoio na estruturação de código, revisão textual e organização documental); (4) forma de revisão humana realizada pela equipe; e (5) limitações percebidas, reafirmando que todas as entrevistas e testes foram conduzidos pela equipe sem fabricação de dados.
+
+Em conformidade com a Seção 23.1 do edital, o grupo declara que utilizou ferramentas de **Inteligência Artificial generativa** como apoio ao longo do desenvolvimento do projeto[cite: 23, 30]:
+
+1. **Ferramentas Utilizadas:** Assistentes de IA generativa (modelos de linguagem) empregados como apoio de produtividade ao longo das etapas do trabalho[cite: 23, 30].
+2. **Finalidade:** Apoio na estruturação e refatoração de código, revisão textual, organização de documentos e apoio à preparação de roteiros e slides de apresentação[cite: 23, 30].
+3. **Atividades em que Foi Utilizada:** Geração/revisão de trechos de código e testes, organização de seções do relatório e do dossiê, e revisão de clareza e formatação do texto[cite: 23, 30].
+4. **Revisão Humana:** Todo conteúdo gerado ou sugerido por IA foi lido, conferido e ajustado pelos integrantes responsáveis de cada seção, confrontando com o código-fonte do repositório, os requisitos do edital e os registros reais do projeto[cite: 23, 30].
+5. **Limitações Percebidas:** As ferramentas podem produzir generalizações, inferências comerciais ou suposições não verificadas nos dados locais, além de exigir revisão cuidadosa de formatação e consistência entre seções[cite: 23, 30].
+6. **Garantia de Integridade das Evidências:** Nenhuma entrevista, participante, resposta de questionário, dado ou resultado de teste foi fabricado ou substituído por IA; as validações foram conduzidas com pessoas reais do público-alvo e revisadas pela equipe[cite: 23, 30].
 
 ---
 
@@ -543,14 +621,26 @@ Por fim, os estudos técnico, tributário e societário identificam condições 
 ---
 
 ## 44. Referências
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:* Fontes oficiais e bibliográficas consultadas ao longo do trabalho (Osterwalder & Pigneur — *Business Model Generation*; ABRAS; Sebrae; IBGE/CONCLA; Lei Complementar nº 123/2006; Lei nº 9.609/1998 — Lei do Software; Lei nº 13.709/2018 — LGPD; Câmara dos Deputados — PLP 25/2026; JUCEMG; Receita Federal/Redesim).
+
+- **ABRAS — Associação Brasileira de Supermercados.** *Pesquisa de Perdas no Varejo Brasileiro* (relatório de referência setorial citado no projeto). Disponível em: `https://static.abras.com.br/pdf/perdas2021.pdf`.
+- **Sebrae.** *Estudos e pesquisas sobre gestão e uso de tecnologia em micro e pequenas empresas* (documento de referência citado no projeto). Disponível em: `https://bibliotecas.sebrae.com.br/chronus/ARQUIVOS_CHRONUS/bds/bds.nsf/ab9bb501c8904a780096e107a93aeace/%24File/19680.pdf`.
+- **Osterwalder, A.; Pigneur, Y.** *Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers*. John Wiley & Sons.
+- **Brasil.** *Lei nº 10.406, de 10 de janeiro de 2002* (Código Civil Brasileiro — Sociedade Limitada, arts. 1.052 a 1.087).
+- **Brasil.** *Lei Complementar nº 123, de 14 de dezembro de 2006* (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte — Simples Nacional).
+- **Brasil.** *Lei nº 9.609, de 19 de fevereiro de 1998* (Dispõe sobre a proteção da propriedade intelectual de programa de computador, sua comercialização no País e dá outras providências).
+- **Brasil.** *Lei nº 9.279, de 14 de maio de 1996* (Regula direitos e obrigações relativos à propriedade industrial).
+- **Brasil.** *Lei nº 13.709, de 14 de agosto de 2018* (Lei Geral de Proteção de Dados Pessoais — LGPD).
+- **Brasil.** *Lei Complementar nº 238, de 21 de outubro de 2026* e **Câmara dos Deputados.** *PLP 25/2026* (referências legislativas citadas na análise de enquadramento).
+- **Receita Federal / Simples Nacional.** *Perguntas e Respostas do Simples Nacional* e portal oficial do Simples Nacional (`https://www8.receita.fazenda.gov.br/SimplesNacional/`).
+- **IBGE / CONCLA.** *Classificação Nacional de Atividades Econômicas (CNAE)* — códigos `6203-1/00`, `6202-3/00`, `6319-4/00` e `6209-1/00`.
+- **INPI — Instituto Nacional da Propriedade Industrial.** *Guia Básico de Marcas* e registro de programas de computador (`https://www.gov.br/inpi/`).
+- **Redesim / JUCEMG.** Fluxo digital de abertura empresarial e registro mercantil em Minas Gerais.
+- **Mercado Pago.** *Tarifas e meios de pagamento* (referência de taxa utilizada na simulação financeira).
 
 ---
 
-## 45. Apêndices (Registro das Contribuições Individuais, Link do Vídeo Pitch e Repositório no Github)
+## 45. Apêndices (Registro das Contribuições Individuais e Link do Vídeo Pitch)
 > **[PREENCHER — Responsável: Heitor Vieira]**  
 > *O que inserir aqui:*  
-> 1. **Link do Vídeo da Apresentação Final / Pitch no YouTube:** https://www.youtube.com/watch?v=LEJQPZQevQ8 
-> 2. **Link do repositório no Github:** https://github.com/petterdouglas/PrazoCerto
-> 3. **Tabela de Registro das Contribuições Individuais dos 4 Integrantes (Item 18.2.21 do Edital):** Detalhando as entregas, módulos de código, entrevistas/testes e seções do dossiê/relatório produzidos por **Gabriel Coelho Costa**, **Heitor Ramos Vieira Rocha**, **Lucas Reis Silvino** e **Petter Douglas Rodrigues Araújo**.
+> 1. **Link do Vídeo da Apresentação Final / Pitch no YouTube:** https://www.youtube.com/watch?v=LEJQPZQevQ8
+> 2. **Tabela de Registro das Contribuições Individuais dos 4 Integrantes (Item 18.2.21 do Edital):** Detalhando as entregas, módulos de código, entrevistas/testes e seções do dossiê/relatório produzidos por **Gabriel Coelho Costa**, **Heitor Ramos Vieira Rocha**, **Lucas Reis Silvino** e **Petter Douglas Rodrigues Araújo**.
