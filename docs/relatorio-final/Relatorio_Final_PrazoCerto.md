@@ -640,7 +640,14 @@ Por fim, os estudos técnico, tributário e societário identificam condições 
 ---
 
 ## 45. Apêndices (Registro das Contribuições Individuais e Link do Vídeo Pitch)
-> **[PREENCHER — Responsável: Heitor Vieira]**  
-> *O que inserir aqui:*  
-> 1. **Link do Vídeo da Apresentação Final / Pitch no YouTube:** https://www.youtube.com/watch?v=LEJQPZQevQ8
-> 2. **Tabela de Registro das Contribuições Individuais dos 4 Integrantes (Item 18.2.21 do Edital):** Detalhando as entregas, módulos de código, entrevistas/testes e seções do dossiê/relatório produzidos por **Gabriel Coelho Costa**, **Heitor Ramos Vieira Rocha**, **Lucas Reis Silvino** e **Petter Douglas Rodrigues Araújo**.
+
+- **Link do Vídeo da Apresentação Final / Pitch no YouTube:** https://www.youtube.com/watch?v=LEJQPZQevQ8 *(Configurado como Público ou Não listado, conforme Seção 20 do edital)*[cite: 20, 28, 32].
+
+### Registro das Contribuições Individuais dos Integrantes Ativos (Item 18.2.21)
+
+| Integrante | Foco na Entrega 5 e Pitch | Contribuições no Código / Repositório / Validação | Seções do Relatório / Dossiê e Vídeo |
+| :--- | :--- | :--- | :--- |
+| **Gabriel Coelho Costa** | Validação do problema, concorrentes e viabilidade mercadológica, financeira e tributária[cite: 29, 32]. | Consolidação de evidências da Entrega 2, análise de concorrentes e simulações financeira, tributária e comercial[cite: 29, 30]. | Tópicos 7, 8, 9, 21, 24, 34, 35 e 36; Bloco 1 do vídeo (~00:00 a 03:15)[cite: 29, 30, 32]. |
+| **Heitor Ramos Vieira Rocha** | Modelo de negócio (Canvas), Go-to-Market, viabilidade operacional e governança/IA[cite: 30, 32]. | Atualização do `README.md`, organização de referências e registro de contribuições; apoio às atividades de validação/organização do grupo[cite: 28, 30]. | Tópicos 10, 11, 12, 23, 37, 38, 39, 41, 44 e 45; Bloco 2 do vídeo (~03:15 a 06:15)[cite: 30, 32]. |
+| **Lucas Reis Silvino** | Validação de usabilidade do MVP, formalização societária e fechamento do relatório[cite: 30, 32]. | Consolidação dos 5 testes de usabilidade (Entrega 4), capturas/evidências e minutas societárias em `docs/entrega-05/`[cite: 30, 31]. | Tópicos 19, 20, 25 a 29, 42 e 43; Bloco 4 do vídeo (~09:45 a 13:00)[cite: 31, 32]. |
+| **Petter Douglas Rodrigues Araújo** | Core do MVP, viabilidade técnica, propriedade intelectual e segurança/LGPD[cite: 28, 32]. | Desenvolvimento/integração do MVP (Node.js/Express/MySQL/Front-end), motor do Farol, deploy e documentação técnica[cite: 28, 29, 32]. | Tópicos 1 a 6, 13 a 18, 22, 30, 31, 32, 33 e 40; Bloco 3 do vídeo (~06:15 a 09:45)[cite: 28, 29, 32]. |
